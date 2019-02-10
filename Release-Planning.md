@@ -3,7 +3,10 @@ Head functionalities need to be present before nested functionalities can be imp
 ```diff
 + Functionalities due for part 4 are highlighted in green
 - Functionalities due for part 5 are highlighted in red
+```
 
+**Book Data:**
+```diff
 +US 01.01.01
 +As an owner, I want to add a book in my books, each denoted with a clear, 
 +suitable description (at least title, author, and ISBN). Rationale: Add books that
@@ -52,7 +55,10 @@ Head functionalities need to be present before nested functionalities can be imp
 +    US 01.02.01
 +    As an owner, I want the book description by scanning it off the book
 +    (at least the ISBN). Rationale: Convenient for the user.
+```
 
+**User Account:**
+```diff
 +US 02.01.01
 +As an owner or borrower, I want a profile with a unique username and 
 +contact information. Rationale: Unique accounts and basic contact info to display.
@@ -78,7 +84,10 @@ Head functionalities need to be present before nested functionalities can be imp
 -    US 05.03.01
 -    As a borrower, I want to be notified of an accepted request. Rationale: Display requests 
 -    so the user acts on other user's actions. 
+```
 
+**Borrowing Books:**
+```diff
 +US 03.02.01
 +As a borrower, I want search results to show each book not currently accepted or 
 +borrowed with its description, owner username, and status. Rationale: Displays books
@@ -110,8 +119,9 @@ Head functionalities need to be present before nested functionalities can be imp
 
 ```
 
-Potential “wow”:
-
+**Potential “wow”:**
+```
 As a borrower, I want to be able to rate the condition and content of the book I have borrowed.
 As a borrower and owner, I want to be able to rate the user I borrowed from and the user that borrowed from me.
 As a borrower, I want to filter or order my search results by rating.
+```
