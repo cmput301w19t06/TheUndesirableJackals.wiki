@@ -1,11 +1,7 @@
+You also add user stories for the additional requirements of your "wow" feature.
 
+Rationale is the "why" of a user story, in the form:
+As a <who/role>, I want <what/goal>, so that <why/benefit>
 
-Quis rerum assumenda soluta similique. Et in quisquam dolor velit sed ab fugit architecto. Aliquam dolorum voluptas labore eligendi magnam cumque maxime. Rerum maxime sint quis itaque nihil sunt. Officia quibusdam aspernatur facere.
-
-Ullam eum eaque eius cum molestias. Quia autem voluptates amet. Officia iure neque nostrum ipsum. Similique dolorem quia aspernatur in dolorem. In ipsa deserunt eaque aut veniam quibusdam. Voluptatibus rem neque molestias repudiandae.
-
-Odio asperiores ratione et ad facere tenetur eius. Quia aperiam exercitationem saepe perferendis. Reiciendis amet unde quis natus.
-
-Ut dolor perferendis est molestias mollitia. Iure rem odio praesentium enim consectetur voluptate recusandae aliquam. Nemo magni ut occaecati. Illo delectus nam commodi facere dolorem et. Officia quia occaecati consequatur.
-
-Cumque quos sunt id ratione quia. Aut et cumque saepe repellendus veritatis et aut debitis. Porro dolorum aut qui voluptates dolore eum cumque et.
+US 01.02.01
+As an owner, I want the book description by scanning it off the book (at least the ISBN), _so that I avoid the effort of having to enter information about a book by hand.
