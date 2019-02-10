@@ -1,10 +1,10 @@
-Books
+BookBook
 
 US 01.01.01
-As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
+As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).Because why the f not
 
 US 01.02.01
-As an owner, I want the book description by scanning it off the book (at least the ISBN).
+As an owner, I want the book description by scanning it off the book (at least the ISBN). because why not
 
 US 01.03.01
 As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed.
