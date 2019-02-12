@@ -2,7 +2,7 @@
 
 [Home](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki)
 
-[Project BookBook](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Project-BookBook)
+[**Project BookBook**](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Project-BookBook)
 
 **Project Information**
 
