@@ -1,6 +1,6 @@
 **Wiki**
 
-*[Home](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki)
+[Home](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki)
 
 **Project Information**
 
