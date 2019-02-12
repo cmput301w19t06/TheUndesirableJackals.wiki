@@ -1,4 +1,4 @@
-Shown below are all the functionalities that will be implemented in this project. These are organized such that header functionalities need to be present before nested functionalities can be implemented. 
+Shown below are all the functionalities that will be implemented in this project. These are organized such that head functionalities need to be present before nested functionalities can be implemented. 
 
 ```diff
 + Functionalities due for part 4 are highlighted in green
