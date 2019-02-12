@@ -1,4 +1,4 @@
-_Welcome to Project BookBook, created by The Undesirable Jackals._
+_Welcome to Project BookBook by The Undesirable Jackals._
 
 
 * [**Project BookBook**](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Project-BookBook)
