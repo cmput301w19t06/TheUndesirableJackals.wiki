@@ -42,8 +42,8 @@ As a <who/role>, I want <what/goal>. rationale: <why/benefit>
        are able to see and accept requests.
 
 1.     US 05.01.01
-       As an owner, I want to accept a request on one of my books. (Any other requests are 
-       declined.) Rationale: Users are able to lend books.
+       As an owner, I want to accept a request on one of my books. (Any other requests 
+       are declined.) Rationale: Users are able to lend books.
 
 1.     US 05.02.01
        As an owner, I want to decline a request on one of my books. Rationale: User
