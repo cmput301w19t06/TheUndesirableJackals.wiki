@@ -20,8 +20,8 @@ As a <who/role>, I want <what/goal>. rationale: <why/benefit>
 
 1.     US 03.02.01
        As a borrower, I want search results to show each book not currently accepted or 
-       borrowed with its description, owner username, and status. Rationale: Displays books
-       the user can currently borrow.
+       borrowed with its description, owner username, and status. Rationale: Displays 
+       books the user can currently borrow.
 
 1.     US 03.01.01
        As a borrower, I want to specify a set of keywords, and search for all books 
@@ -42,8 +42,8 @@ As a <who/role>, I want <what/goal>. rationale: <why/benefit>
        are able to see and accept requests.
 
 1.     US 05.01.01
-       As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
-       Rationale: Users are able to lend books.
+       As an owner, I want to accept a request on one of my books. (Any other requests are 
+       declined.) Rationale: Users are able to lend books.
 
 1.     US 05.02.01
        As an owner, I want to decline a request on one of my books. Rationale: User
@@ -51,8 +51,8 @@ As a <who/role>, I want <what/goal>. rationale: <why/benefit>
        is more than one.
 
 1.     US 05.03.01
-       As a borrower, I want to be notified of an accepted request. Rationale: Display requests 
-       so the user acts on other user's actions.
+       As a borrower, I want to be notified of an accepted request. Rationale: Display 
+       requests so the user acts on other user's actions.
 
 1.     US 01.05.01
        As an owner, I want to view a list of all my books, filtered by status. Rationale:
@@ -76,8 +76,8 @@ As a <who/role>, I want <what/goal>. rationale: <why/benefit>
 
 1.     US 06.03.01
        As a borrower, I want to view a list of books I am borrowing, each book with its
-       description and owner username. Rationale: Shows the user the books they are currently
-       holding.
+       description and owner username. Rationale: Shows the user the books they are 
+       currently holding.
 
 1.     US 01.04.01
        As an owner, I want to view a list of all my books, and their descriptions, 
@@ -116,7 +116,8 @@ As a <who/role>, I want <what/goal>. rationale: <why/benefit>
 
 1.     US 09.02.01
        As a borrower, I want to view the geo location of where to receive a book I will
-       be borrowing. Rationale: Gives the user an idea of where they need to pick up the book.
+       be borrowing. Rationale: Gives the user an idea of where they need to pick up the 
+       book.
 
 1.     US 01.02.01
        As an owner, I want the book description by scanning it off the book
