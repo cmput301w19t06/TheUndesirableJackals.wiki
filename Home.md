@@ -1,6 +1,9 @@
 ## Welcome to Project BookBook by The Undesirable Jackals!
 
-### What is BookBook? 
+### What is BookBook?
+ 
+[[https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/what_obama.gif]]
+
 Have you ever wanted to book a book, but don't know where to book the book?
 
 Well... look no further!
