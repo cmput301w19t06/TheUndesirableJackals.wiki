@@ -19,6 +19,9 @@
 ### 1. Login Activity
 [Back to top](#table-of-contents)
 
+![Login Activity Image](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-LoginActivity.jpg)
+
+
 **1.1 Initial startup/login**
 
 * The first view a user will see when the app launched
@@ -28,8 +31,6 @@
 
 * Walks users through the sign up process
 * User must enter a unique username and email, password and phone number
-
-![Login Activity Image](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-LoginActivity.jpg)
 
 ### 2. Main Home View
 [Back to top](#table-of-contents)
