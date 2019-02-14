@@ -37,6 +37,7 @@
 ![Main Home View  Image](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-MainHomeView.jpg)
 
 **2.1 My Books tab**
+
 * 
 
 **2.2 Library tab**
