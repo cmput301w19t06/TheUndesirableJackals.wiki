@@ -1,7 +1,20 @@
-_Welcome to Project BookBook by The Undesirable Jackals._
+### Welcome to Project BookBook by The Undesirable Jackals.
 
+### What is BookBook❓ 
+Have you ever wanted to book a book, but don't know where to book the book?
 
-* [**Project BookBook**](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Project-BookBook)
+Well... look no further!
+
+**BookBook** is a simple, attractive, and easy-to-use Android application which allows book owners to record the books they have and loan them to borrowers.
+
+### The Developers
+
+A group of students who randomly generated the team name: The Undesirable Jackals!
+
+### Our Goal
+
+To pass 301 👍
+
 * [Coding Convention](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md)
 
 **Project Information**
