@@ -14,7 +14,7 @@
 
 ### [7. Borrowing](#7-borrowing-1)
 
-### [8. Returning](8-returning-1)
+### [8. Returning](#8-returning-1)
 
 ### 1. Login Activity
 [Back to top](#table-of-contents)
