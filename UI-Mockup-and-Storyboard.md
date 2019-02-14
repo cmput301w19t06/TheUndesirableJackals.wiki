@@ -21,7 +21,6 @@
 
 ![Login Activity Image](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-LoginActivity.jpg)
 
-
 **1.1 Initial startup/login**
 
 * The first view a user will see when the app launched
@@ -36,6 +35,13 @@
 [Back to top](#table-of-contents)
 
 ![Main Home View  Image](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-MainHomeView.jpg)
+
+**2.1 My Books tab**
+* 
+
+**2.2 Library tab**
+
+**2.3 Borrowed tab**
 
 ### 3. Additional Menu
 [Back to top](#table-of-contents)
