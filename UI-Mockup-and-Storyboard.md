@@ -19,6 +19,8 @@
 ### 1. Login Activity
 [Back to top](#table-of-contents)
 
+![](https://drive.google.com/a/ualberta.ca/file/d/1AP8yF_PducFEa1KLsETq65wZB-hqrds-/view?usp=sharing)
+
 ### 2. Main Home View
 [Back to top](#table-of-contents)
 
