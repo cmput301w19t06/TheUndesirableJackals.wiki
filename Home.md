@@ -5,7 +5,7 @@ Have you ever wanted to book a book, but don't know where to book the book?
 
 Well... look no further!
 
-**BookBook** is a simple, attractive, and easy-to-use Android application which allows book owners to record the books they have and loan them to borrowers.
+**BookBook** is a simple, attractive, and easy-to-use Android application which allows book enthusiasts to record the books they have and loan them to other book enthusiasts (or normal people).
 
 ### The Developers
 
