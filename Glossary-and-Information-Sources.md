@@ -11,7 +11,7 @@
 |`Geo-location`|A geo-location is simple a GPS coordinate defined by the geographic coordinate system (GCS) which uses a three-dimensional spherical surface to define locations on the earth. [1]|
 | `ISBN` | An ISBN is an International Standard Book Number with 10 digits in length [2]. |
 |`Owner`|A user who owns a book that can be borrowed by other users|
-|`Requested`|A book status which indicates |
+|`Requested`|As a borrower, this is a book status which indicates that a borrow request has been sent to the owner. As the owner of the book, this indicate that a user sent a request to borrow your book.|
 |`Scanning`|Defined as the act of scanning bar code for retrieving book information. Scanning is also used to indicate the change in book possession between borrower and owner.|
 |`Status`|Current status of the book in the application system. Status can be: available, requested, accepted, or borrowed.|
 |`Title`|Part of the book description indicating the published title of the book.|
