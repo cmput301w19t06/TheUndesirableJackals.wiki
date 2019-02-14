@@ -1,111 +1,139 @@
-You also add user stories for the additional requirements of your "wow" feature.
+The following is an estimate of the story point value of each story. Requirements are organized in sub-groups "must do", "should do" and "could do". The list in each sub-group is sorted in decreasing order of priority (1 having the highest priority). 
 
-Rationale is the "why" of a user story, in the form:
-As a <who/role>, I want <what/goal>, so that <why/benefit>
+Stories are presented in the form:
+As a <who/role>, I want <what/goal>. rationale: <why/benefit>
 
-Deadlines: Part 4, part 5
+# **Must do:**
+1.     US 02.01.01
+       As an owner or borrower, I want a profile with a unique username and 
+       contact information. Rationale: Unique accounts and basic contact info to display.
 
-US 01.01.01
-As an owner, I want to add a book in my books, each denoted with a clear, 
-suitable description (at least title, author, and ISBN). Why: The user needs to add books and their information so they can be displayed to potential borrowers. 
+1.     US 01.01.01
+       As an owner, I want to add a book in my books, each denoted with a clear, 
+       suitable description (at least title, author, and ISBN). Rationale: Add books that
+       will be displayed for other users to see and borrow.
 
-US 01.03.01
-As an owner or borrower, I want a book to have a status of one of: available, 
-requested, accepted, or borrowed. Why: The book’s status will be used when filtering searches of available books. 
+1.     US 01.03.01
+       As an owner or borrower, I want a book to have a status of one of: available, 
+       requested, accepted, or borrowed. Rationale: Shows the current status of the book
+       to other users.
 
-US 06.01.01
-As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed. Why: It is convenient and user friendly 
+1.     US 03.02.01
+       As a borrower, I want search results to show each book not currently accepted or 
+       borrowed with its description, owner username, and status. Rationale: Displays books
+       the user can currently borrow.
 
-US 06.02.01
-As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it. Why: It is convenient and user friendly
+1.     US 03.01.01
+       As a borrower, I want to specify a set of keywords, and search for all books 
+       that are not currently accepted or borrowed whose description contains all the
+       keywords. Rationale: Gives the user options to search for books they are 
+       interested in.
 
-US 07.01.01
-As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available. Why: It is convenient and user friendly
+1.     US 04.01.01
+       As a borrower, I want to request a book that is not currently accepted 
+       or borrowed. Rationale: Gives the user the option to borrow a book.
 
-US 07.02.01
-As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.  Because this is easier than typing in what book I have, and because the ISBN specifies that the book is the correct one.
+1.     US 04.03.01
+       As an owner, I want to be notified of a request. Rationale: Display requests 
+       so the user acts on other user's actions.
 
-US 01.06.01
-As an owner, I want to view and edit a book description in my books. Why: handle input mistakes or description updates such as book condition.
+1.     US 04.04.01
+       As an owner, I want to view all the requests on one of my books. Rationale: Users
+       are able to see and accept requests.
 
-US 01.07.01
-As an owner, I want to delete a book in my books. Why: the user will be able remove a book no longer available to be borrowed.
+1.     US 05.01.01
+       As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
+       Rationale: Users are able to lend books.
 
-US 04.04.01
-As an owner, I want to view all the requests on one of my books so that I may discriminate in favour of more reputable borrowers.
+1.     US 05.02.01
+       As an owner, I want to decline a request on one of my books. Rationale: User
+       is able to choose who to lend their books to or discard requests when there 
+       is more than one.
 
-US 05.01.01
-As an owner, I want to accept a request on one of my books so I can initiate the process of arranging a meeting. (Any other requests are declined.)
+1.     US 05.03.01
+       As a borrower, I want to be notified of an accepted request. Rationale: Display requests 
+       so the user acts on other user's actions.
 
-US 05.02.01
-As an owner, I want to decline a request on one of my books because I don’t want just anybody to be able to borrow my books.
+1.     US 01.05.01
+       As an owner, I want to view a list of all my books, filtered by status. Rationale:
+       Check current status of books.
 
-US 08.01.01
-As an owner, I want to optionally attach a photograph to a book of mine because it attracts borrowers to my page.
+# **Should do:**
+1.     US 02.03.01
+       As an owner or borrower, I want to retrieve and show the profile of a presented 
+       username. Rationale: Check contact info.
 
-US 08.02.01
-As an owner, I want to delete any attached photograph for a book of mine because I may have added  the wrong photograph.
+1.     US 04.02.01
+       As a borrower, I want to view a list of books I have requested, each book with 
+       its description, and owner username. Rationale: Displays the books the user 
+       have requested so they know what user they need to potentially contact if 
+       the request is not answered.
 
-US 08.03.01
-As an owner or borrower, I want to view any attached photograph for a book because I sometimes choose to read a book based on its cover alone.
+1.     US 05.04.01
+       As a borrower, I want to view a list of books I have requested that are accepted, 
+       each book with its description, and owner username. Rationale: Show the books the 
+       user is going to obtain and is currently waiting to get.
 
-US 02.01.01
-As an owner or borrower, I want a profile with a unique username and contact information so people can easily contact me.
+1.     US 06.03.01
+       As a borrower, I want to view a list of books I am borrowing, each book with its
+       description and owner username. Rationale: Shows the user the books they are currently
+       holding.
 
-US 02.03.01
-As an owner or borrower, I want to retrieve and show the profile of a presented username so that I can easily contact people. 
+1.     US 01.04.01
+       As an owner, I want to view a list of all my books, and their descriptions, 
+       statuses, and current borrowers. Rationale: Check current status and info of 
+       user's books.
 
-US 02.02.01
-As an owner or borrower, I want to edit the contact information in my profile because I may have changed my phone number or email.
+1.     US 01.06.01
+       As an owner, I want to view and edit a book description in my books. Rationale:
+       Fixing mistakes or updating book info such as condition.
 
-US 04.03.01
-As an owner, I want to be notified of a request so that I can respond in a timely manner.
+1.     US 01.07.01
+       As an owner, I want to delete a book in my books. Rationale: Remove books users 
+       no longer want to display or lend.
 
-US 05.03.01
-As a borrower, I want to be notified of an accepted request so that I can arrange a meeting with the owner as soon as possible. 
+1.     US 02.02.01
+       As an owner or borrower, I want to edit the contact information in my profile.
+       US 09.01.01. Rationale: Update info.
 
-US 03.02.01
-As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.  So that I know who I am borrowing from, I know what the book is about, and I know that the book is still available to be borrowed.
+# **Could do:**
+1.     US 08.01.01
+       As an owner, I want to optionally attach a photograph to a book of mine.
+       Rationale: show the condition of a book.
 
-US 03.01.01
-As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords. So I can search for books efficiently, saving me time.
-  	
-US 04.01.01
-As a borrower, I want to request a book that is not currently accepted or borrowed. So I know the books I want to borrow are available. 
+1.     US 08.02.01
+       As an owner, I want to delete any attached photograph for a book of mine.
+       Rationale: Do not show the condition of a book.
 
-US 09.01.01
-As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book.  So I can specify a neutral and safe location for both parties, and so both parties know they are at the correct location.
+1.     US 08.03.01
+       As an owner or borrower, I want to view any attached photograph for a book.
+       Rationale: Se the condition of a book.
 
-US 09.02.01
-As a borrower, I want to view the geo location of where to receive a book I will be borrowing. So I can familiarize myself with the location and where to go.
+1.     US 09.01.01
+       As an owner, I want to specify a geo location on a map of where to receive a 
+       book when I accept a request on the book. Rationale: Show other users potential
+       meeting places.
 
-US 01.04.01
-As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers. So I can have a one panel view of all my books.
+1.     US 09.02.01
+       As a borrower, I want to view the geo location of where to receive a book I will
+       be borrowing. Rationale: Gives the user an idea of where they need to pick up the book.
 
-US 01.05.01
-As an owner, I want to view a list of all my books, filtered by status. So I know the status of all my books in one view.
+1.     US 01.02.01
+       As an owner, I want the book description by scanning it off the book
+       (at least the ISBN). Rationale: Convenient for the user.
 
-US 04.02.01
-As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.  So that I know which books I have duplicate requests for, allowing me to remove duplicate requests, and I also want to know they are each from different owners.
+1.     US 06.01.01
+       As an owner, I want to hand over a book by scanning the book ISBN code 
+       and denoting the book as borrowed. Rationale: Convenient for the user.
 
-US 05.04.01
-As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.  Because I want to know if I should look for the same book from someone else instead,  and I also want to know what each book is about.
+1.     US 07.02.01
+       As an owner, I want to receive a returned book by scanning the book ISBN 
+       code to confirm I have it available. Rationale: Convenient for the user.
 
-US 06.03.01
-As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username.  Because I want to know who to return it to, how many books I have borrowed, and what each book I have borrowed is about.
+1.     US 07.01.01
+       As a borrower, I want to hand over a book I borrowed by scanning the book ISBN 
+       code to denote the book as available. Rationale: Convenient for the user.
 
-US 01.02.01
-As an owner, I want the book description by scanning it off the book (at least the ISBN).   So I don’t have to type it in manually, and so I have a digital description of the book.
-
-
-
-
-Potential “wow”:
-
-As a borrower, I want to be able to rate the condition and content of the book I have borrowed. Why: To let other users make more informed choices.
-As a borrower and owner, I want to be able to rate the user I borrowed from and the user that borrowed from me.
-As a borrower, I want to filter or order my search results by rating.
-
-As a owner, I want to be able to accept someone’s request to borrow my book before they are able to able to instant message me because I want to able to discriminate in who is able to contact me.
-
-
+1.     US 06.02.01
+       As a borrower, I want to receive an accepted book by scanning the book ISBN 
+       code to confirm I have borrowed it. Rationale: Convenient for the user.
