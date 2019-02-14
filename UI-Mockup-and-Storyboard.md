@@ -1,4 +1,4 @@
-## Table of Contents
+### Table of Contents
 
 1. [Login Activity](#1-login-activity)
 
@@ -35,7 +35,7 @@
 ### 2. Main Home View
 [Back to top](#table-of-contents)
 
-
+![Main Home View  Image](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-MainHomeView.jpg)
 
 ### 3. Additional Menu
 [Back to top](#table-of-contents)
