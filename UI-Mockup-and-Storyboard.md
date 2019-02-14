@@ -10,11 +10,11 @@
 
 5. [Searching](#5-searching)
 
-6. [Requesting](#6-requesting)
+6. [Requesting Books](#6-requesting)
 
-7. [Borrowing](#7-borrowing)
+7. [Borrowing Books](#7-borrowing)
 
-8. [Returning](#8-returning)
+8. [Returning Books](#8-returning)
 
 ### 1. Login Activity
 [Back to top](#table-of-contents)
