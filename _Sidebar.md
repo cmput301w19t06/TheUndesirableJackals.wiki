@@ -2,8 +2,6 @@
 
 [Home](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki)
 
-[**Project BookBook**](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Project-BookBook)
-
 **Project Information**
 * [Release Planning](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Release-Planning)
 * [Requirement Specifications](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Requirement-Specification)
