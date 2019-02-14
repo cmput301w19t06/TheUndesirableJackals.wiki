@@ -13,9 +13,7 @@ A group of students who randomly generated the team name: The Undesirable Jackal
 
 ### Our Goal
 
-To pass 301 👍
-
-* [Coding Convention](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md)
+To create something that we can be proud of (Oh and also to pass CMPUT 301 👍).
 
 **Project Information**
 
@@ -23,3 +21,6 @@ To pass 301 👍
 * [Requirement Specifications](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Requirement-Specification)
 * [UI Mockup & Storyboard](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/UI-Mockup-and-Storyboard)
 * [Glossary & Information Sources](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Glossary-and-Information-Sources)
+
+**Other Information**
+* [Coding Convention](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md)
