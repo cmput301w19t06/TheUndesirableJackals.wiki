@@ -57,6 +57,13 @@
 
 ### 3. Additional Menu
 [Back to top](#table-of-contents)
+![Additional Menu View image](https://user-images.githubusercontent.com/38965572/52832821-89b44b00-3097-11e9-8219-309dd0dd46ad.png)
+
+**3.1 Profile**
+* Stores user contact information
+**3.2 Notifications**
+* Notifies a user about an accepted or a declined request
+* A user tabs on it, then a message is displayed to them
 
 ### 4. User Profile
 [Back to top](#table-of-contents)
