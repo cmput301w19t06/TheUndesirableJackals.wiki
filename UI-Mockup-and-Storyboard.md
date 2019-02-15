@@ -59,6 +59,7 @@
 ### 3. Additional Menu
 [Back to top](#table-of-contents)
 
+
 ![Additional Menu View Image](https://user-images.githubusercontent.com/38965572/52834805-d0f30980-30a0-11e9-9439-b561eb7590b6.png)
 
 **3.1 Profile**
@@ -80,6 +81,7 @@
 
 ### 5. Searching
 [Back to top](#table-of-contents)
+(https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Searchviews)
 
 ### 6. Requesting
 [Back to top](#table-of-contents)
