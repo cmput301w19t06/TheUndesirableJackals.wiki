@@ -59,8 +59,7 @@
 ### 3. Additional Menu
 [Back to top](#table-of-contents)
 
-
-![Additional Menu View Image](https://user-images.githubusercontent.com/38965572/52834805-d0f30980-30a0-11e9-9439-b561eb7590b6.png)
+![Additional Menu View Image](https://user-images.githubusercontent.com/38965572/52835765-1a455800-30a5-11e9-93e5-76af781b1849.png)
 
 **3.1 Profile**
 * Stores user contact information
