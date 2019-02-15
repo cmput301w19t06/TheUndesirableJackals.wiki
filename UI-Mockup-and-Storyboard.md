@@ -6,7 +6,7 @@
 
 3. [Additional Menu](#3-additional-menu)
 
-4. [Adding/Deleting books in My Books](#4-Adding/Deleting books in My Books tab)
+4. [Adding/Deleting books in My Books] (#4-Adding/Deleting books in My Books)
 
 5. [Searching](#5-searching)
 
