@@ -61,6 +61,7 @@
 
 **3.1 Profile**
 * Stores user contact information
+
 **3.2 Notifications**
 * Notifies a user about an accepted or a declined request
 * A user tabs on it, then a message is displayed to them
