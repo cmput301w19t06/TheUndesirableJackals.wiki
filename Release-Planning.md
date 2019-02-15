@@ -46,8 +46,8 @@ Shown below are all the functionalities that will be implemented in this project
 +    are able to see and accept requests.
 
 -    	US 05.01.01
--   	As an owner, I want to accept a request on one of my books. (Any other requests are declined.)
--       Rationale: Users are able to lend books.
+-   	As an owner, I want to accept a request on one of my books. (Any other requests 
+-       are declined.) Rationale: Users are able to lend books.
 
 -    	US 05.02.01
 -	As an owner, I want to decline a request on one of my books. Rationale: User
@@ -103,8 +103,8 @@ Shown below are all the functionalities that will be implemented in this project
 -    so the user acts on other user's actions.
 
 -    US 05.03.01
--    As a borrower, I want to be notified of an accepted request. Rationale: Display requests 
--    so the user acts on other user's actions. 
+-    As a borrower, I want to be notified of an accepted request. Rationale: Display 
+-    requests so the user acts on other user's actions. 
 ```
 
 **Borrowing Books:**
@@ -137,18 +137,38 @@ Shown below are all the functionalities that will be implemented in this project
 
 -    US 06.03.01
 -    As a borrower, I want to view a list of books I am borrowing, each book with its
--    description and owner username. Rationale: Shows the user the books they are currently
--    holding.
+-    description and owner username. Rationale: Shows the user the books they are 
+-    currently holding.
 
 +    US 09.02.01
 +    As a borrower, I want to view the geo location of where to receive a book I will
-+    be borrowing. Rationale: Gives the user an idea of where they need to pick up the book.
++    be borrowing. Rationale: Gives the user an idea of where they need to pick up the 
++    book.
 
 ```
 
-**Potential “wow”:**
-```
-As a borrower, I want to be able to rate the condition and content of the book I have borrowed.
-As a borrower and owner, I want to be able to rate the user I borrowed from and the user that borrowed from me.
-As a borrower, I want to filter or order my search results by rating.
+**"WOW" factor:**
+```diff
+- As an owner or borrower, I want to be able to send text messages to other users.
+- rationale: Option to communicate through the app for enquires regarding books.
+
+-    As an owner or borrower, I want to be notified of new messages. Rationale:
+-    Display new messages to users so they can respond as quickly as they can.
+
+-    As an owner or borrower, I want to view a list of all my conversations sorted 
+-    from most recent to oldest. Rationale: Able to see all message history and 
+-    continue conversations.
+
+- As an owner or borrower, I want to be able to add other users to my friendlist.
+- Rationale: Have a list of people of interest.
+
+-    As an owner or borrower, I want to accept friend requsts. Rationale: Gives the
+-    option to be selective with the people added to the friend list. 
+
+-    As an owner or borrower, I want to decline friend requsts. Rationale: Gives the
+-    option to be selective with the people added to the friend list.
+
+-    As an owner or borrower, I want to see friend recomendations on the basis of 
+-    common books borrowed/owned, friends in common and search history. Rationale: 
+-    Give the users the option to meet new people.
 ```
