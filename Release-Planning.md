@@ -11,66 +11,66 @@ Each story has been assigned an estimated story point. A story point is a value 
 ```diff
 + US 01.01.01 / Story Point: 2
 + As an owner, I want to add a book in my books, each denoted with a clear, 
-+ suitable description (at least title, author, and ISBN). Rationale: Add books that
-+ will be displayed for other users to see and borrow.
++ suitable description (at least title, author, and ISBN) beacuse I want to
++ add books that other users can see and borrow.
 
 +    US 01.03.01 / Story Point: 1
 +    As an owner or borrower, I want a book to have a status of one of: available, 
-+    requested, accepted, or borrowed. Rationale: Shows the current status of the book
-+    to other users.
++    requested, accepted, or borrowed so that I know the current status of my, or
++    other people's books.
 
 -       US 06.01.01 / Story Point: 7
 -      	As an owner, I want to hand over a book by scanning the book ISBN code 
--    	and denoting the book as borrowed. Rationale: Convenient for the user.
+-    	and denoting the book as borrowed since that is convenient and robust.
 
 -    	US 07.02.01 / Story Point: 7
 -    	As an owner, I want to receive a returned book by scanning the book ISBN 
--    	code to confirm I have it available. Rationale: Convenient for the user.
+-    	code to confirm I have it available since that is convenient and robust.
 
 -       US 07.01.01 / Story Point: 7
 -       As a borrower, I want to hand over a book I borrowed by scanning the book 
--       ISBN code to denote the book as available. Rationale: Convenient for the user.
+-       ISBN code to denote the book as available because it confirms I handed it back.
 
 -    	US 06.02.01 / Story Point: 7
 -     	As a borrower, I want to receive an accepted book by scanning the book ISBN 
--       code to confirm I have borrowed it. Rationale: Convenient for the user.
+-       code to confirm I have borrowed it since it is convenient.
 
 +    US 01.06.01 / Story Point: 2
-+    As an owner, I want to view and edit a book description in my books. Rationale:
-+    Fixing mistakes or updating book info such as condition.
++    As an owner, I want to view and edit a book description in my books which allows me
++    to fix mistakes or updating book info such as condition.
 
 +    US 01.07.01 / Story Point: 2
-+    As an owner, I want to delete a book in my books. Rationale: Remove books users 
-+    no longer want to display or lend.
++    As an owner, I want to delete a book in my books so I can choose to
++    no longer display or lend one of my books.
 
 +    US 04.04.01 / Story Point: 3
-+    As an owner, I want to view all the requests on one of my books. Rationale: Users
-+    are able to see and accept requests.
++    As an owner, I want to view all the requests on one of my books so I can choose which 
++    requests or borrowers to accept or deny.
 
 -    	US 05.01.01 / Story Point: 2
 -   	As an owner, I want to accept a request on one of my books. (Any other 
--       requests are declined.) Rationale: Users are able to lend books.
+-       requests are declined.) so that I am able to lend books intuitively.
 
 -    	US 05.02.01 / Story Point: 1
--	As an owner, I want to decline a request on one of my books. Rationale: User
--       is able to choose who to lend their books to or discard requests when there 
--       is more than one.
+-	As an owner, I want to decline a request on one of my books, so I can 
+-       to choose who to lend my books to or discard requests when there 
+-       are more than one.
 
 +    US 08.01.01 / Story Point: 4
-+    As an owner, I want to optionally attach a photograph to a book of mine.
-+    Rationale: show the condition of a book.
++    As an owner, I want to optionally attach a photograph to a book of mine
++    so I can track the condition of a book.
 
 +       US 08.02.01 / Story Point: 2
-+       As an owner, I want to delete any attached photograph for a book of mine.
-+       Rationale: Do not show the condition of a book.
++       As an owner, I want to delete any attached photograph for a book of mine
++       so I can update the condition of a book by removing old photos.
 
 +       US 08.03.01 / Story Point: 2
-+    	As an owner or borrower, I want to view any attached photograph for a book.
-+       Rationale: Se the condition of a book.
++    	As an owner or borrower, I want to view any attached photograph for a book
++       so I can see the condition of a book.
 
 +    US 01.02.01 / Story Point: 7
 +    As an owner, I want the book description by scanning it off the book
-+    (at least the ISBN). Rationale: Convenient for the user.
++    (at least the ISBN) because it is quick, convenient, and more accurate.
 ```
 
 ## **User Account:**
