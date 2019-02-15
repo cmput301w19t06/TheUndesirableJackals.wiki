@@ -114,6 +114,7 @@
 * Allows a user to edit a book on their list
 * User can change information about the book
 * User can also delete a book
+
 **4.9 Editting**
 * Shows a book in edit view
 
