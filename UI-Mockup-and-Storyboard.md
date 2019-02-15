@@ -60,7 +60,7 @@
 ## 3. Additional Menu
 [Back to top](#table-of-contents)
 
-![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-AdditionalMenuView.png)
+![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Additional%20MenuVIew.png)
 
 **3.1 Profile**
 * Stores user contact information
