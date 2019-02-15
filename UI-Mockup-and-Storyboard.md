@@ -233,7 +233,7 @@
 ## 8. Messaging and Managing Friends
 [Back to top](#table-of-contents)
 
-![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-MessagingFriends.png)
+![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Messagingfriends.png)
 
 **8.1 Friend Profile**
 
