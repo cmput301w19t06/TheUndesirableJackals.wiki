@@ -6,15 +6,13 @@
 
 3. [Additional Menu](#3-additional-menu)
 
-4. [Adding And Deleting Books In My Books](#4-adding and deleting books in my books)
+4. [Adding And Deleting Books In My Books] (#4-adding and deleting books in my books)
 
 5. [Searching](#5-searching)
 
 6. [Requesting Books](#6-requesting)
 
-7. [Borrowing Books](#7-borrowing)
-
-8. [Returning Books](#8-returning)
+7. [Returning Books](#7-returning)
 
 ### 1. Login Activity
 [Back to top](#table-of-contents)
@@ -127,8 +125,5 @@
 ### 6. Requesting
 [Back to top](#table-of-contents)
 
-### 7. Borrowing
-[Back to top](#table-of-contents)
-
-### 8. Returning
+### 7. Returning
 [Back to top](#table-of-contents)
