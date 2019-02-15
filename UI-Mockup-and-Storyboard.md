@@ -63,6 +63,7 @@
 
 **3.1 Profile**
 * Stores user contact information
+* A user can edit this information
 
 **3.2 Notifications**
 * Notifies a user about an accepted or a declined request
