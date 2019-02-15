@@ -12,7 +12,7 @@
 
 6. [Requesting Books](#6-requesting-books)
 
-7. [Returning Books](#7-returning)
+7. [Returning Books](#7-returning-books)
 
 8. [Messaging and Managing Friends](#8-Messaging-and-Managing-Friends)
 
