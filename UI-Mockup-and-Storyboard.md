@@ -200,7 +200,7 @@
 ## 7. Returning Books
 [Back to top](#table-of-contents)
 
-![mockupandstoryboard-returning](https://user-images.githubusercontent.com/38965572/52883186-515c4d80-3127-11e9-95e5-552543512329.png)
+![mockupandstoryboard-returning](https://user-images.githubusercontent.com/38965572/52883347-d6dffd80-3127-11e9-9731-957a8f9f48d2.png)
 
 **7.1.1 Borrowed Book View**
 
