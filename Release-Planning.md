@@ -1,13 +1,13 @@
-Shown below are all the functionalities that will be implemented in this project. These are organized such that head functionalities need to be present before nested functionalities can be implemented. 
-
-Each story has been assigned an estimated story point. A story point is a value between 1 and 10 relative to the amount of time, risk / uncertainty and complexity of the task. Roughly speaking a task that is assigned 2 will required twice the effort of a story assigned a 1.
-
+## **Plan:**
+Shown below are all the functionalities that will be implemented in part 4 and 5 of the project. These are organized such that head functionalities need to be present before nested functionalities can be implemented. 
 ```diff
 + Functionalities due for part 4 are highlighted in green
 - Functionalities due for part 5 are highlighted in red
 ```
+## **Story Point:**
+Each story has been assigned an estimated story point. A story point is a value between 1 and 10 relative to the amount of time, risk / uncertainty and complexity of the task. Roughly speaking a task that is assigned 2 will required twice the effort of a story assigned a 1.
 
-**Book Data:**
+## **Book Data:**
 ```diff
 + US 01.01.01 / Story Point: 2
 + As an owner, I want to add a book in my books, each denoted with a clear, 
@@ -73,7 +73,7 @@ Each story has been assigned an estimated story point. A story point is a value 
 +    (at least the ISBN). Rationale: Convenient for the user.
 ```
 
-**User Account:**
+## **User Account:**
 ```diff
 +  US 02.01.01 / Story Point: 2
 +  As an owner or borrower, I want a profile with a unique username and 
@@ -110,7 +110,7 @@ Each story has been assigned an estimated story point. A story point is a value 
 -    requests so the user acts on other user's actions. 
 ```
 
-**Borrowing Books:**
+## **Borrowing Books:**
 ```diff
 + US 03.02.01 / Story Point: 4
 + As a borrower, I want search results to show each book not currently accepted or 
@@ -150,7 +150,7 @@ Each story has been assigned an estimated story point. A story point is a value 
 
 ```
 
-**"wow" Factor:**
+## **"wow" Factor:**
 ```diff
 - wow Factor 1 / Story Point: 5
 - As an owner or borrower, I want to be able to send text messages to other users.
