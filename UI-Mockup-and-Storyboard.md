@@ -81,8 +81,8 @@
 
 ### 5. Searching
 [Back to top](#table-of-contents)
-![Searching View Image]
-(https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Searchviews)
+
+![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Searchviews)
 
 ### 6. Requesting
 [Back to top](#table-of-contents)
