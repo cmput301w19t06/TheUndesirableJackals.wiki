@@ -5,7 +5,7 @@ Shown below are all the functionalities that will be implemented in part 4 and 5
 - Functionalities due for part 5 are highlighted in red
 ```
 ## **Story Point:**
-Each story has been assigned an estimated story point. A story point is a value between 1 and 10 relative to the amount of time, risk / uncertainty and complexity of the task. Roughly speaking a task that is assigned 2 will required twice the effort of a story assigned a 1.
+Each story has been assigned an estimated story point. A story point is a value between 1 and 10 relative to the amount of time, risk / uncertainty and complexity of the task. Roughly speaking a story that is assigned 2 will required twice the effort of a story assigned a 1.
 
 ## **Book Data:**
 ```diff
