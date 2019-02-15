@@ -96,6 +96,19 @@ As a <who/role>, I want <what/goal>. rationale: <why/benefit>
        As an owner or borrower, I want to edit the contact information in my profile.
        US 09.01.01. Rationale: Update info.
 
+1.     wow Factor
+       As an owner or borrower, I want to be able to send text messages to other users.
+       rationale: Option to communicate through the app for enquires regarding books.
+
+1.     wow Factor
+       As an owner or borrower, I want to be notified of new messages. Rationale:
+       Display new messages to users so they can respond as quickly as they can.
+
+1.     wow Factor
+       As an owner or borrower, I want to view a list of all my conversations sorted 
+       from most recent to oldest. Rationale: Able to see all message history and 
+       continue conversations.
+
 # **Could do:**
 1.     US 08.01.01
        As an owner, I want to optionally attach a photograph to a book of mine.
@@ -108,6 +121,23 @@ As a <who/role>, I want <what/goal>. rationale: <why/benefit>
 1.     US 08.03.01
        As an owner or borrower, I want to view any attached photograph for a book.
        Rationale: Se the condition of a book.
+
+1.     wow Factor
+       As an owner or borrower, I want to be able to add other users to my friendlist.
+       Rationale: Have a list of people of interest.
+
+1.     wow Factor
+       As an owner or borrower, I want to accept friend requests. Rationale: Gives the
+       option to be selective with the people added to the friend list. 
+
+1.     wow Factor
+       As an owner or borrower, I want to decline friend requests. Rationale: Gives the
+       option to be selective with the people added to the friend list.
+
+1.     wow Factor
+       As an owner or borrower, I want to see friend recomendations on the basis of 
+       common books borrowed/owned, friends in common and search history. Rationale: 
+       Give the users the option to meet new people.
 
 1.     US 09.01.01
        As an owner, I want to specify a geo location on a map of where to receive a 
