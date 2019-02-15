@@ -85,7 +85,7 @@
 ## 4. Adding and Deleting books in My Books
 [Back to top](#table-of-contents)
 
-![mockupandstoryboard-adding deleting books](https://user-images.githubusercontent.com/38965572/52842482-79629700-30bc-11e9-8a60-0118ce14b30c.png)
+![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Adding%26DeletingBooks.png)
 
 **4.1 My Books Tab**
 * Shows A list of books a user owns
@@ -113,7 +113,7 @@
 * User can change information about the book
 * User can also delete a book
 
-**4.9 Editting**
+**4.8 Editing**
 * Shows a book in edit view
 
 **4.9 Deleted The Book Entry**
