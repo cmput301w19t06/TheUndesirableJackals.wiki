@@ -26,8 +26,8 @@ Shown below are all the functionalities that will be implemented in this project
 -    	code to confirm I have it available. Rationale: Convenient for the user.
 
 -       US 07.01.01
--       As a borrower, I want to hand over a book I borrowed by scanning the book ISBN 
--    	code to denote the book as available. Rationale: Convenient for the user.
+-       As a borrower, I want to hand over a book I borrowed by scanning the book 
+-       ISBN code to denote the book as available. Rationale: Convenient for the user.
 
 -    	US 06.02.01
 -     	As a borrower, I want to receive an accepted book by scanning the book ISBN 
@@ -46,8 +46,8 @@ Shown below are all the functionalities that will be implemented in this project
 +    are able to see and accept requests.
 
 -    	US 05.01.01
--   	As an owner, I want to accept a request on one of my books. (Any other requests 
--       are declined.) Rationale: Users are able to lend books.
+-   	As an owner, I want to accept a request on one of my books. (Any other 
+-       requests are declined.) Rationale: Users are able to lend books.
 
 -    	US 05.02.01
 -	As an owner, I want to decline a request on one of my books. Rationale: User
@@ -90,8 +90,8 @@ Shown below are all the functionalities that will be implemented in this project
 +    meeting places.
 
 +    US 01.05.01
-+    As an owner, I want to view a list of all my books, filtered by status. Rationale:
-+    Check current status of books.
++    As an owner, I want to view a list of all my books, filtered by status. 
++    Rationale: Check current status of books.
 
 +    US 01.04.01
 +    As an owner, I want to view a list of all my books, and their descriptions, 
@@ -131,9 +131,9 @@ Shown below are all the functionalities that will be implemented in this project
 -    the request is not answered.
 
 -    US 05.04.01
--    As a borrower, I want to view a list of books I have requested that are accepted, 
--    each book with its description, and owner username. Rationale: Show the books the 
--    user is going to obtain and is currently waiting to get.
+-    As a borrower, I want to view a list of books I have requested that are accepted 
+-    each book with its description, and owner username. Rationale: Show the books 
+-    the user is going to obtain and is currently waiting to get.
 
 -    US 06.03.01
 -    As a borrower, I want to view a list of books I am borrowing, each book with its
