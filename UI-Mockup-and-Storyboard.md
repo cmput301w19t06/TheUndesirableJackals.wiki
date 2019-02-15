@@ -200,7 +200,7 @@
 ## 7. Returning Books
 [Back to top](#table-of-contents)
 
-![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Returning.png)
+![mockupandstoryboard-returning](https://user-images.githubusercontent.com/38965572/52883186-515c4d80-3127-11e9-95e5-552543512329.png)
 
 **7.1.1 Borrowed Book View**
 
@@ -236,7 +236,7 @@
 
 **7.2.5 Notify Borrower**
 
-* Notify borrower about the pick up location
+* Borrower is notified about the pick up location
 
 ## 8. Messaging and Managing Friends
 [Back to top](#table-of-contents)
