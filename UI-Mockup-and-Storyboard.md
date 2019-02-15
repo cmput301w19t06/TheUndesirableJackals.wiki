@@ -10,13 +10,11 @@
 
 5. [Searching](#5-searching)
 
-6. [Requesting Books](#6-requesting)
+6. [Requesting Books](#6-requesting-books)
 
 7. [Returning Books](#7-returning)
 
-8. [Handing Off Books](#8-Hand-Off)
-
-9. [Messaging and Managing Friends](#9-Messaging-and-Managing-Friends)
+8. [Messaging and Managing Friends](#8-Messaging-and-Managing-Friends)
 
 ## 1. Login Activity
 
@@ -168,7 +166,7 @@
 * List view of books fitting filter chosen
 * Ability to view more details on book
 
-## 6. Requesting
+## 6. Requesting Books
 [Back to top](#table-of-contents)
 
 ![Requesting](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Requesting.jpg)
@@ -188,7 +186,17 @@
 
 ![Requesting2](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Requesting2.jpg)
 
+**6.3 (Book hand off owner's perspective)**
+* 6.3.1 From the "My Books" list, the owner will select a book that has been accepted for borrowing.
+* 6.3.2 The owner then selects the book to be handed off. This view shows information about the book, its borrower, and the hand off button.
+* 6.3.3 ISBN scanner. Scanning the book on this view will indicate that the owner is about to hand of the book.
+* 6.3.4 After scanning the book, the book status will be changed to borrowed and a quick message will show about the action that has been done.
 
+**6.3 (Book hand off borrower's perspective)**
+* 6.3.1 Borrower checks borrowed books tab to see the accepted book to be borrowed
+* 6.3.2 Borrower selects the book and book information will be shown
+* 6.3.3 Once the borrower pushes the receive button, they will be prompted to scan the ISBN of the book to ensure that the borrower has received the book
+* 6.3.4 Book has been scanned and book status will be changed to borrowed
 ## 7. Returning Books
 [Back to top](#table-of-contents)
 
@@ -222,26 +230,23 @@
 
 * Confirms that the book was received
 
-## 8. Handing Off Books
-[Back to top](#table-of-contents)
-
-## 9. Messaging and Managing Friends
+## 8. Messaging and Managing Friends
 [Back to top](#table-of-contents)
 
 ![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-MessagingFriends.png)
 
-**9.1 Friend Profile**
+**8.1 Friend Profile**
 
 * Display Friend profile (Username, rating, contact info)
 * Ability to message Friend
 * Ability to unfriend Friend
 
-**9.2 Friend Messaging**
+**8.2 Friend Messaging**
 
 * List view of previous sent messages
 * Ability to send new message
 
-**9.3 Suggested Friend Profile***
+**8.3 Suggested Friend Profile***
 
 * Display suggested Friend profile (Username, rating, contact info)
 * Ability to message suggested Friend
