@@ -58,7 +58,8 @@
 
 ### 3. Additional Menu
 [Back to top](#table-of-contents)
-![Additional Menu View image](https://user-images.githubusercontent.com/38965572/52832821-89b44b00-3097-11e9-8219-309dd0dd46ad.png)
+
+![Additional Menu View Image](https://user-images.githubusercontent.com/38965572/52834805-d0f30980-30a0-11e9-9439-b561eb7590b6.png)
 
 **3.1 Profile**
 * Stores user contact information
@@ -66,6 +67,13 @@
 **3.2 Notifications**
 * Notifies a user about an accepted or a declined request
 * A user tabs on it, then a message is displayed to them
+
+**3.3 Borrow Requests**
+* Shows the status of a list of books a user requested 
+
+**3.4 Lend Requests**
+* Shows a list of user's books requested by other users
+
 
 ### 4. User Profile
 [Back to top](#table-of-contents)
