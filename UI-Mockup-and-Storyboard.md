@@ -87,6 +87,41 @@
 ### 4. Adding and Deleting books in My Books
 [Back to top](#table-of-contents)
 
+![mockupandstoryboard-adding deleting books](https://user-images.githubusercontent.com/38965572/52842482-79629700-30bc-11e9-8a60-0118ce14b30c.png)
+
+**4.1 My Books Tab**
+* Shows A list of books a user owns
+* A message is displayed if a user doesn't own books or deleted all of their books
+* User Tabs the floating add button to add books
+
+**4.2 Scan**
+* A user is allowed to scan a book's ISBN
+
+**4.3 ISBN Generated**
+* When a user scans a book the ISBN is generated
+* The user can add the additional information manually
+
+**4.4 Add A New Book Manually**
+* Allows a user to add a new book by typing
+
+**4.5 Submitting**
+* Shows the information the owner typed before hitting the submission button
+
+**4.6 User Owned Book List**
+* Shows books that are added on the owner's book list
+
+**4.7 Tab To Edit**
+* Allows a user to edit a book on their list
+* User can change information about the book
+* User can also delete a book
+**4.9 Editting**
+* Shows a book in edit view
+
+**4.9 Deleted The Book Entry**
+* User is Prompt to a message indicating there are no current books 
+
+
+
 ### 5. Searching
 [Back to top](#table-of-contents)
 
