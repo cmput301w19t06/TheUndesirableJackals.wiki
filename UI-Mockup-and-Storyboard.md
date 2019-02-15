@@ -18,7 +18,7 @@
 
 9. [Messaging and Managing Friends](#9-Messaging-and-Managing-Friends)
 
-### 1. Login Activity
+## 1. Login Activity
 
 [Back to top](#table-of-contents)
 
@@ -34,7 +34,7 @@
 * Walks users through the sign up process
 * User must enter a unique username and email, password and phone number
 
-### 2. Main Home View
+## 2. Main Home View
 [Back to top](#table-of-contents)
 
 ![Main Home View  Image](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-MainHomeView.jpg)
@@ -59,7 +59,7 @@
 * Ability to search books by keywords
 * Ability to view more details on book
 
-### 3. Additional Menu
+## 3. Additional Menu
 [Back to top](#table-of-contents)
 
 ![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-AdditionalMenuView.png)
@@ -84,7 +84,7 @@
 * Ability to access Friends profiles
 
 
-### 4. Adding and Deleting books in My Books
+## 4. Adding and Deleting books in My Books
 [Back to top](#table-of-contents)
 
 ![mockupandstoryboard-adding deleting books](https://user-images.githubusercontent.com/38965572/52842482-79629700-30bc-11e9-8a60-0118ce14b30c.png)
@@ -123,7 +123,7 @@
 
 
 
-### 5. Searching
+## 5. Searching
 [Back to top](#table-of-contents)
 
 ![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Searchviews)
@@ -168,11 +168,19 @@
 * List view of books fitting filter chosen
 * Ability to view more details on book
 
-### 6. Requesting
+## 6. Requesting
 [Back to top](#table-of-contents)
 
-### 7. Returning
+![Requesting](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Requesting.jpg)
+
+* some explanation
+
+![Requesting2](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Requesting2.jpg)
+
+
+## 7. Returning
 [Back to top](#table-of-contents)
+
 ![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Returning.png)
 
 **7.1.1 Borrowed Book View**
@@ -203,10 +211,10 @@
 
 * Confirms that the book was received
 
-### 8. Hand Off
+## 8. Handing Off Books
 [Back to top](#table-of-contents)
 
-### 9. Messaging and Managing Friends
+## 9. Messaging and Managing Friends
 [Back to top](#table-of-contents)
 
 ![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-MessagingFriends.png)
