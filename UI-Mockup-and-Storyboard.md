@@ -178,7 +178,7 @@
 ![Requesting2](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Requesting2.jpg)
 
 
-## 7. Returning
+## 7. Returning Books
 [Back to top](#table-of-contents)
 
 ![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Returning.png)
