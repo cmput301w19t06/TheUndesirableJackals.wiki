@@ -6,7 +6,7 @@
 
 3. [Additional Menu](#3-additional-menu)
 
-4. [User Profile](#4-user-profile)
+4. [Adding/Deleting books in My Books](#4-Adding/Deleting books in My Books tab)
 
 5. [Searching](#5-searching)
 
@@ -76,7 +76,7 @@
 * Shows a list of user's books requested by other users
 
 
-### 4. User Profile
+### 4. Adding/Deleting books in My Books
 [Back to top](#table-of-contents)
 
 ### 5. Searching
