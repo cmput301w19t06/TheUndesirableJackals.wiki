@@ -42,6 +42,7 @@
 * Ability to view more details of a specific book
 * Ability to add another book
 * Ability to search by books by keywords
+* Ability to filter books by status
 
 **2.2 Library tab**
 
