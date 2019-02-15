@@ -1,7 +1,9 @@
-The following is an estimate of the story point value of each story. Requirements are organized in sub-groups "must do", "should do" and "could do". The list in each sub-group is sorted in decreasing order of priority (1 having the highest priority). 
+Requirements are organized in sub-groups "must do", "should do" and "could do". The list in each sub-group is sorted in decreasing order of priority (1 having the highest priority). 
 
 Stories are presented in the form:
-As a <who/role>, I want <what/goal>. rationale: <why/benefit>
+
+       <ID number of story>
+       As a <who/role>, I want <what/goal>. rationale: <why/benefit>
 
 # **Must do:**
 1.     US 02.01.01
@@ -96,15 +98,15 @@ As a <who/role>, I want <what/goal>. rationale: <why/benefit>
        As an owner or borrower, I want to edit the contact information in my profile.
        US 09.01.01. Rationale: Update info.
 
-1.     wow Factor
+1.     wow Factor 1
        As an owner or borrower, I want to be able to send text messages to other users.
        rationale: Option to communicate through the app for enquires regarding books.
 
-1.     wow Factor
+1.     wow Factor 2
        As an owner or borrower, I want to be notified of new messages. Rationale:
        Display new messages to users so they can respond as quickly as they can.
 
-1.     wow Factor
+1.     wow Factor 3
        As an owner or borrower, I want to view a list of all my conversations sorted 
        from most recent to oldest. Rationale: Able to see all message history and 
        continue conversations.
@@ -122,19 +124,19 @@ As a <who/role>, I want <what/goal>. rationale: <why/benefit>
        As an owner or borrower, I want to view any attached photograph for a book.
        Rationale: Se the condition of a book.
 
-1.     wow Factor
+1.     wow Factor 4
        As an owner or borrower, I want to be able to add other users to my friendlist.
        Rationale: Have a list of people of interest.
 
-1.     wow Factor
+1.     wow Factor 5
        As an owner or borrower, I want to accept friend requests. Rationale: Gives the
        option to be selective with the people added to the friend list. 
 
-1.     wow Factor
+1.     wow Factor 6
        As an owner or borrower, I want to decline friend requests. Rationale: Gives the
        option to be selective with the people added to the friend list.
 
-1.     wow Factor
+1.     wow Factor 7
        As an owner or borrower, I want to see friend recomendations on the basis of 
        common books borrowed/owned, friends in common and search history. Rationale: 
        Give the users the option to meet new people.
