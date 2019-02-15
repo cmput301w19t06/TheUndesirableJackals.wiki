@@ -6,7 +6,7 @@
 
 3. [Additional Menu](#3-additional-menu)
 
-4. [Adding And Deleting Books In My Books] (#4-adding and deleting books in my books)
+4. [Adding And Deleting Books In My Books](#4-adding-and-deleting-books-in-my-books)
 
 5. [Searching](#5-searching)
 
@@ -14,7 +14,10 @@
 
 7. [Returning Books](#7-returning)
 
+8. [Messaging and Managing Friends](#8-Messaging-and-Managing-Friends)
+
 ### 1. Login Activity
+
 [Back to top](#table-of-contents)
 
 ![Login Activity Image](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-LoginActivity.jpg)
@@ -57,7 +60,7 @@
 ### 3. Additional Menu
 [Back to top](#table-of-contents)
 
-![Additional Menu View Image](https://user-images.githubusercontent.com/38965572/52835765-1a455800-30a5-11e9-93e5-76af781b1849.png)
+![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-AdditionalMenuView.png)
 
 **3.1 Profile**
 * Stores user contact information
@@ -72,6 +75,11 @@
 
 **3.4 Lend Requests**
 * Shows a list of user's books requested by other users
+
+**3.5 Friends List**
+* List view of Friends
+* List view of Suggested Friends
+* Ability to access Friends profiles
 
 
 ### 4. Adding and Deleting books in My Books
@@ -127,3 +135,25 @@
 
 ### 7. Returning
 [Back to top](#table-of-contents)
+
+### 8. Messaging and Managing Friends
+[Back to top](#table-of-contents)
+
+![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-MessagingFriends.png)
+
+**7.1 Friend Profile**
+
+* Display Friend profile (Username, rating, contact info)
+* Ability to message Friend
+* Ability to unfriend Friend
+
+**7.2 Friend Messaging**
+
+* List view of previous sent messages
+* Ability to send new message
+
+**7.3 Suggested Friend Profile***
+
+* Display suggested Friend profile (Username, rating, contact info)
+* Ability to message suggested Friend
+* Ability to friend suggested Friend
