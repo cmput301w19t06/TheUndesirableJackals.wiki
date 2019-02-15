@@ -142,8 +142,8 @@ Shown below are all the functionalities that will be implemented in this project
 
 +    US 09.02.01
 +    As a borrower, I want to view the geo location of where to receive a book I will
-+    be borrowing. Rationale: Gives the user an idea of where they need to pick up the 
-+    book.
++    be borrowing. Rationale: Gives the user an idea of where they need to pick up 
++    the book.
 
 ```
 
