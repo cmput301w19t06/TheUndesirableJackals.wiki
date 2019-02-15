@@ -84,6 +84,46 @@
 
 ![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Searchviews)
 
+**5.1.1 My Books Keyboard**
+
+* Keyboard Appears
+* Prompts for keyword(s) input by User
+
+**5.1.2 My Books tab Search Results**
+
+* List view of User's books containing keyword(s)
+* Ability to view more details on book
+
+**5.2.1 Library tab Keyboard**
+
+* Keyboard Appears
+* Prompts for keyword(s) input by User
+
+**5.2.2 Library tab Search Results**
+
+* List view of available books containing keyword(s)
+* Ability to view more details on book
+
+**5.3.1 Borrowed tab Keyboard**
+
+* Keyboard Appears
+* Prompts for keyword(s) input by User
+
+**5.3.2 Borrowed tab Search Results**
+
+* List view of borrowed books by User containing keyword(s)
+* Ability to view more details on book
+
+**5.4.1 My Books Status filter**
+
+* Menu appears
+* Prompts user for filter choice
+
+**5.4.2 My Books tab filtered results**
+
+* List view of books fitting filter chosen
+* Ability to view more details on book
+
 ### 6. Requesting
 [Back to top](#table-of-contents)
 
