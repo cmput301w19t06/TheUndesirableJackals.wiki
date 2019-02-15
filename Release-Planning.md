@@ -114,39 +114,38 @@ Each story has been assigned an estimated story point. A story point is a value 
 ```diff
 + US 03.02.01 / Story Point: 4
 + As a borrower, I want search results to show each book not currently accepted or 
-+ borrowed with its description, owner username, and status. Rationale: Displays books
-+ the user can currently borrow.
++ borrowed with its description, owner username, and status so I know which books
++ I can currently borrow.
 
 -    US 03.01.01 / Story Point: 6
 -    As a borrower, I want to specify a set of keywords, and search for all books 
 -    that are not currently accepted or borrowed whose description contains all the
--    keywords. Rationale: Gives the user options to search for books they are 
+-    keywords because it gives me the option to search for books that are I am
 -    interested in.
 
 -    US 04.01.01 / Story Point: 2
 -    As a borrower, I want to request a book that is not currently accepted 
--    or borrowed. Rationale: Gives the user the option to borrow a book.
+-    or borrowed because I would like the option to borrow an available book.
 
 -    US 04.02.01 / Story Point: 3
 -    As a borrower, I want to view a list of books I have requested, each book with 
--    its description, and owner username. Rationale: Displays the books the user 
--    have requested so they know what user they need to potentially contact if 
--    the request is not answered.
+-    its description, and owner username so I know what user I need to contact if 
+-    the request is not answered, and so I know which books I requested duplicates of.
 
 -    US 05.04.01 / Story Point: 3
 -    As a borrower, I want to view a list of books I have requested that are accepted 
--    each book with its description, and owner username. Rationale: Show the books 
--    the user is going to obtain and is currently waiting to get.
+-    each book with its description, and owner username so I know the books 
+-    the I am currently waiting to obtain and scan in.
 
 -    US 06.03.01 / Story Point: 3
 -    As a borrower, I want to view a list of books I am borrowing, each book with its
--    description and owner username. Rationale: Shows the user the books they are 
--    currently holding.
+-    description and owner username, so I know what books I have and the person the books
+-    belong to.
+
 
 +    US 09.02.01 / Story Point: 6
-+    As a borrower, I want to view the geo location of where to receive a book I will
-+    be borrowing. Rationale: Gives the user an idea of where they need to pick up 
-+    the book.
++    As a borrower, I want to view the geolocation of where to receive a book I will
++    be borrowing so I know exactly where I need to pick up the book.
 
 ```
 
