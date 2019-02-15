@@ -77,37 +77,37 @@ Each story has been assigned an estimated story point. A story point is a value 
 ```diff
 +  US 02.01.01 / Story Point: 2
 +  As an owner or borrower, I want a profile with a unique username and 
-+  contact information. Rationale: Unique accounts and basic contact info to display.
++  contact information, to keep accounts and basic contact info specific to a user.
 
 +    US 02.03.01 / Story Point: 4
 +    As an owner or borrower, I want to retrieve and show the profile of a presented 
-+    username. Rationale: Check contact info.
++    username so I can check contact and user info.
 
 +    US 02.02.01 / Story Point: 2
-+    As an owner or borrower, I want to edit the contact information in my profile.
-+    US 09.01.01. Rationale: Update info.
++    As an owner or borrower, I want to edit the contact information in my profile
++    because things change and I want to keep my info updated.
 
 +    US 09.01.01 / Story Point: 6
-+    As an owner, I want to specify a geo location on a map of where to receive a 
-+    book when I accept a request on the book. Rationale: Show other users potential
-+    meeting places.
++    As an owner, I want to specify a geolocation on a map of where to receive a 
++    book when I accept a request on the book to show other users potential
++    safe meeting places.
 
 +    US 01.05.01 / Story Point: 4
-+    As an owner, I want to view a list of all my books, filtered by status. 
-+    Rationale: Check current status of books.
++    As an owner, I want to view a list of all my books, filtered by status 
++    so I can check which of my books have what status.
 
 +    US 01.04.01 / Story Point: 5
 +    As an owner, I want to view a list of all my books, and their descriptions, 
-+    statuses, and current borrowers. Rationale: Check current status and info of 
-+    user's books.
++    statuses, and current borrowers to check who borrowed the book and when, 
++    if the book should be returned, and just to read the description of my books.
 
 -    US 04.03.01 / Story Point: 2
--    As an owner, I want to be notified of a request. Rationale: Display requests 
--    so the user acts on other user's actions.
+-    As an owner, I want to be notified of a request so I can give it attention
+-    right away.
 
 -    US 05.03.01 / Story Point: 2
--    As a borrower, I want to be notified of an accepted request. Rationale: Display 
--    requests so the user acts on other user's actions. 
+-    As a borrower, I want to be notified of an accepted request so I can talk to  
+-    the owner and set up a meeting place and time. 
 ```
 
 ## **Borrowing Books:**
