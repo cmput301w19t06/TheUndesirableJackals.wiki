@@ -8,7 +8,7 @@
 |`Book`|Published physical copy of written literary work.|
 |`Borrowed`|A book status which indicates that a book has been scanned by the owner, handed over to the borrower, and also scanned by the borrower.|
 |`Borrower`|A user who borrows a book from another user|
-|'Friend'| A user preferred by another user allowing messaging between them|
+|`Friend`| A user preferred by another user allowing messaging between them|
 |`Geo-location`|A geo-location is simple a GPS coordinate defined by the geographic coordinate system (GCS) which uses a three-dimensional spherical surface to define locations on the earth. [1]|
 | `ISBN` | An ISBN is an International Standard Book Number with 10 digits in length [2]. |
 |`Owner`|A user who owns a book that can be borrowed by other users|
