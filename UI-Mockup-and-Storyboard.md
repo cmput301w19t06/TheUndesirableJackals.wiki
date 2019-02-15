@@ -230,6 +230,14 @@
 
 * Confirms that the book was received
 
+**7.2.4 Set Pick up Location**
+
+* Owner sets up pick up location
+
+**7.2.5 Notify Borrower**
+
+* Notify borrower about the pick up location
+
 ## 8. Messaging and Managing Friends
 [Back to top](#table-of-contents)
 
