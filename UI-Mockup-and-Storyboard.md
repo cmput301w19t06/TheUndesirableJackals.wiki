@@ -173,7 +173,18 @@
 
 ![Requesting](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Requesting.jpg)
 
-* some explanation
+**6.1 (Borrower's Point of view)**
+* 6.1.1 shows an available book in the library
+* 6.1.2 displays the book view of the available book, showing relevant information about the book
+* 6.1.3 shows a quick message to let the borrower know that the request has been sent to the owner of the book. 
+
+**6.2 (Owner's Point of view)**
+* 6.2.1 shows a notification for the newly sent requests
+* 6.2.2 shows where the notification is coming from
+* 6.2.3 displays all the book pending for lend request
+* 6.2.4 based on book title, this view displays all the request on the selected book
+* 6.2.5 once the a book request has been accepted the owner is then prompted to set a meet location for book hand off
+* 6.2.6 shows a quick message to let the borrower know that the request has been accepted and the borrower has been notified
 
 ![Requesting2](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Requesting2.jpg)
 
