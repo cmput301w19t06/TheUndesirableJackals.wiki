@@ -147,7 +147,7 @@ Shown below are all the functionalities that will be implemented in this project
 
 ```
 
-**"WOW" factor:**
+**"wow" Factor:**
 ```diff
 - As an owner or borrower, I want to be able to send text messages to other users.
 - rationale: Option to communicate through the app for enquires regarding books.
@@ -162,10 +162,10 @@ Shown below are all the functionalities that will be implemented in this project
 - As an owner or borrower, I want to be able to add other users to my friendlist.
 - Rationale: Have a list of people of interest.
 
--    As an owner or borrower, I want to accept friend requsts. Rationale: Gives the
+-    As an owner or borrower, I want to accept friend requests. Rationale: Gives the
 -    option to be selective with the people added to the friend list. 
 
--    As an owner or borrower, I want to decline friend requsts. Rationale: Gives the
+-    As an owner or borrower, I want to decline friend requests. Rationale: Gives the
 -    option to be selective with the people added to the friend list.
 
 -    As an owner or borrower, I want to see friend recomendations on the basis of 
