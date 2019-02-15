@@ -14,7 +14,9 @@
 
 7. [Returning Books](#7-returning)
 
-8. [Messaging and Managing Friends](#8-Messaging-and-Managing-Friends)
+8. [Handing Off Books](#8-Hand-Off)
+
+9. [Messaging and Managing Friends](#9-Messaging-and-Managing-Friends)
 
 ### 1. Login Activity
 
@@ -135,24 +137,56 @@
 
 ### 7. Returning
 [Back to top](#table-of-contents)
+![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Returning.png)
 
-### 8. Messaging and Managing Friends
+**7.1.1 Borrowed Book View**
+
+* Book information displayed
+* Ability to return book
+
+**7.1.2 Book Return View**
+
+*Prompt User to scan ISBN
+*Prompt User to rate the Book Lender
+
+**7.1.3 Book Return Confirmation**
+
+* Confirms that the book was returned
+
+**7.2.1 Lent Book View**
+
+* Book information displayed
+* Ability to receive book
+
+**7.2.2 Book Receive View**
+
+*Prompt User to scan ISBN
+*Prompt User to rate the Book Borrower
+
+**7.1.3 Book Receive Confirmation**
+
+* Confirms that the book was received
+
+### 8. Hand Off
+[Back to top](#table-of-contents)
+
+### 9. Messaging and Managing Friends
 [Back to top](#table-of-contents)
 
 ![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-MessagingFriends.png)
 
-**7.1 Friend Profile**
+**9.1 Friend Profile**
 
 * Display Friend profile (Username, rating, contact info)
 * Ability to message Friend
 * Ability to unfriend Friend
 
-**7.2 Friend Messaging**
+**9.2 Friend Messaging**
 
 * List view of previous sent messages
 * Ability to send new message
 
-**7.3 Suggested Friend Profile***
+**9.3 Suggested Friend Profile***
 
 * Display suggested Friend profile (Username, rating, contact info)
 * Ability to message suggested Friend
