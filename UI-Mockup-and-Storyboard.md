@@ -38,11 +38,22 @@
 
 **2.1 My Books tab**
 
-* 
+* List and access to every book user has inputted
+* Ability to view more details of a specific book
+* Ability to add another book
+* Ability to search by books by keywords
 
 **2.2 Library tab**
 
+* List view of every book currently available
+* Ability to search by keywords
+* Ability to view more details on book
+
 **2.3 Borrowed tab**
+
+* List view of books User is currently borrowing
+* Ability to search books by keywords
+* Ability to view more details on book
 
 ### 3. Additional Menu
 [Back to top](#table-of-contents)
