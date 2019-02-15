@@ -153,32 +153,32 @@ Each story has been assigned an estimated story point. A story point is a value 
 ## **"wow" Factor:**
 ```diff
 - wow Factor 1 / Story Point: 5
-- As an owner or borrower, I want to be able to send text messages to other users.
-- rationale: Option to communicate through the app for enquires regarding books.
+- As an owner or borrower, I want to be able to send messages to other users
+- so I can communicate using the app for inquiries regarding books.
 
 -    wow Factor 2 / Story Point: 2
--    As an owner or borrower, I want to be notified of new messages. Rationale:
--    Display new messages to users so they can respond as quickly as they can.
+-    As an owner or borrower, I want to be notified of new messages so I can
+-    respond to the message as quickly as possible.
 
 -    wow Factor 3 / Story Point: 3
 -    As an owner or borrower, I want to view a list of all my conversations sorted 
--    from most recent to oldest. Rationale: Able to see all message history and 
--    continue conversations.
+-    from most recent to oldest so I can see all my message history and go back to
+-    continue old conversations.
 
 - wow Factor 4 / Story Point: 3
-- As an owner or borrower, I want to be able to add other users to my friendlist.
-- Rationale: Have a list of people of interest.
+- As an owner or borrower, I want to be able to add other users to my friends list
+- so I can have a list of people with similar interests.
 
 -    wow Factor 5 / Story Point: 2
--    As an owner or borrower, I want to accept friend requests. Rationale: Gives the
--    option to be selective with the people added to the friend list. 
+-    As an owner or borrower, I want to accept friend requests so I have the
+-    option to be selective with the people added to my friends list.
 
 -    wow Factor 6 / Story Point: 2
--    As an owner or borrower, I want to decline friend requests. Rationale: Gives the
--    option to be selective with the people added to the friend list.
+-    As an owner or borrower, I want to decline friend requests so I have the
+-    option to be selective with the people added to my friends list.
 
 -    wow Factor 7 / Story Point: 5
--    As an owner or borrower, I want to see friend recomendations on the basis of 
--    common books borrowed/owned, friends in common and search history. Rationale: 
--    Give the users the option to meet new people.
+-    As an owner or borrower, I want to see friend recommendations on the basis of 
+-    common books borrowed/owned, friends in common and search history because it 
+-    give me the option to meet similar people and get new book recommendations.
 ```
