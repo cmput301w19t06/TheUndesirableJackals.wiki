@@ -212,20 +212,3 @@ As an owner or borrower, I want to be notified of new messages so I can respond 
 ### wow Factor 3 / Story Point: 3
 **Story:**\
 As an owner or borrower, I want to view a list of all my conversations sorted from most recent to oldest so I can see all my message history and go back to continue old conversations.
-
-### wow Factor 4 / Story Point: 3
-**Story:**\
-As an owner or borrower, I want to be able to add other users to my friends list so I can have a list of people with similar interests.
-
-### wow Factor 5 / Story Point: 2
-**Story:**\
-As an owner or borrower, I want to accept friend requests so I have the option to be selective with the people added to my friends list.
-
-### wow Factor 6 / Story Point: 2
-**Story:**\
-As an owner or borrower, I want to decline friend requests so I have the option to be selective with the people added to my friends list.
-
-### wow Factor 7 / Story Point: 5
-**Story:**\
-As an owner or borrower, I want to see friend recommendations on the basis of common books borrowed/owned, friends in common and search history because it give me the option to meet similar people and get new book recommendations.
-
