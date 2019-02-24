@@ -33,30 +33,62 @@ Stories are presented in the form:
        option to be selective with the people added to the friend list.
 
 1.     wow Factor 7
-       As an owner or borrower, I want to see friend recomendations on the basis of 
+       As an owner or borrower, I want to see friend recommendations on the basis of 
        common books borrowed/owned, friends in common and search history. Rationale: 
        Give the users the option to meet new people.
 
 ## Use Cases:
 
+### Start Conversation:
+
+*      Title: "Start New Conversation"
+       Primary Actor:  Book Owner
+       Goal in Context:  To send and receive real time messages
+       Trigger:  A borrower is accepted to borrow a book, and no conversation exists already.  OR a friend list conversation is selected 
+       Scope:  Individuals communicating within the app, a small activity which is the subset of the whole borrowing task 
+       Level:  ! (User Goal)
+       Stakeholders and Interests:  Owners and Borrowers, they would like communication without giving out personal details
+       Precondition:  Book is available, and Owner has accepted a specific borrower to borrow the book
+       Post condition:  Conversation is created between two users.
+
+*      Basic Flow:  
+       1- Owner selects an owned book that has requests
+       2- Owner selects the desired borrower they want to lend the book out to
+       3- Conversation between the users is created automatically
+
+### Add a Friend:
+
+*      Title:  Add a Friend
+       Primary Actor:  Book Enthusiast
+       Goal:  To add a suggested friend to "friends list"
+       Trigger:  Book Enthusiast selects "Find Friends"
+       Scope:  One of the main features of the app, a full activity creation
+       Level:  ! (User Goal)
+       Stakeholder and Interests:  The users of the app, interested in finding new friends or new book suggestions from people with common interests
+
+*      Basic Flow:
+       1- User selects "Find Friends"
+       2- App aggregates all owned and borrowed books from triggering user
+       3- App finds other users with similar (some books in common) interests
+       4- Suggested Friends are listed in order of most similar
+       5- Friends get sent a friend request
+
 ### Send a Message:
 
-*      Use Case Name: SendMessage
-       Participating Actors: User (primary)
+*      Title: Send Message
+       Participating Actors: Owner (primary), Borrower
        Goal: Send a message to another user
        Trigger: User selects the option to send a message
-       Precondition: User knows the name of the user they want to message      
-       Postcondition: the message will be sent to the respective user
+       Precondition: Conversation between users exists      
+       Post condition: Message will be sent to the respective user
 
 *      Basic Flow:
        1- User selects the option to send a message
-       2- System prompts the user to enter the receiver's name and message
-       3- User writes the receiver's name and message
+       2- System prompts the user to enter the receiver's message
+       3- User writes the receiver's message
        4- System sends the message
 
-*      Exceptions:
-       2- User name does not exist
-       2.1- System displays an error and returns to step 2
+
 
 # Other Functionalities:
 ## **Must do:**
