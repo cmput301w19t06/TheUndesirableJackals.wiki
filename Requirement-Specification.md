@@ -65,6 +65,8 @@ Stories are presented in the form:
        Scope:  One of the main features of the app, a full activity creation
        Level:  ! (User Goal)
        Stakeholder and Interests:  The users of the app, interested in finding new friends or new book suggestions from people with common interests
+       Precondition:  Users have common books/interests
+       Post condition:  User is sent a Friend request
 
 *      Basic Flow:
        1- User selects "Find Friends"
