@@ -1,4 +1,4 @@
-
+# # 
 ## **Story Point:**
 Each story has been assigned an estimated story point. A story point is a value between 1 and 10 relative to the amount of time, risk / uncertainty and complexity of the task. Roughly speaking a story that is assigned 2 will required twice the effort of a story assigned a 1.
 
@@ -6,7 +6,11 @@ Each story has been assigned an estimated story point. A story point is a value 
 
 # Project part 4
 
-Each of the user stories below will need to be complete before project part 4 is due, and will be prioritized in descending order of Story Point value.
+
+
+**Each of the user stories below will need to be complete before project part 4 is due, and will be prioritized in descending order of Story Point value.**
+
+
 
 ## Books:
 
@@ -92,7 +96,11 @@ As a borrower, I want to view the geolocation of where to receive a book I will 
 
 # Project Part 5
 
-Each of the user stories below will need to be complete before project part 5 is due, and will be prioritized in descending order of Story Point value.
+
+
+**Each of the user stories below will need to be complete before project part 5 is due, and will be prioritized in descending order of Story Point value.**
+
+
 
 ## Books:
 
@@ -188,11 +196,3 @@ As a user I want to have a list of my favourite books so other users can see wha
 ### wow Factor 7 / Story Point: 3
 **Story:**\
 As a user I want to categorize books by genre so I can easily find books that I'm interested in
-
-
-
-# WOW Factor Use Cases
-
-
-
-...
