@@ -225,7 +225,7 @@ As a user I want to see recommended potential friends on the basis of common int
 **Story:**\
 As a user I want to have a list of my favourite books so other users can see what I am interested in
 
-### wow Factor 6 / Story Point: 3
+### wow Factor 7 / Story Point: 3
 **Story:**\
 As a user I want to categorize books by genre so I can easily find books that I'm interested in
 
