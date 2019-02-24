@@ -212,3 +212,23 @@ As an owner or borrower, I want to be notified of new messages so I can respond 
 ### wow Factor 3 / Story Point: 3
 **Story:**\
 As an owner or borrower, I want to view a list of all my conversations sorted from most recent to oldest so I can see all my message history and go back to continue old conversations.
+
+### wow Factor 4 / Story Point: 3
+**Story:**\
+As a user I want to add other users as friends so I can easily find users that I'm acquainted with
+
+### wow Factor 5 / Story Point: 3
+**Story:**\
+As a user I want to see recommended potential friends on the basis of common interests so that it is easy to find like minded individuals
+
+### wow Factor 6 / Story Point: 3
+**Story:**\
+As a user I want to have a list of my favourite books so other users can see what I am interested in
+
+### wow Factor 6 / Story Point: 3
+**Story:**\
+As a user I want to categorize books by genre so I can easily find books that I'm interested in
+
+
+
+
