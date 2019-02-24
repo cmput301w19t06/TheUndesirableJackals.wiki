@@ -2,16 +2,13 @@
 ## **Story Point:**
 Each story has been assigned an estimated story point. A story point is a value between 1 and 10 relative to the amount of time, risk / uncertainty and complexity of the task. Roughly speaking a story that is assigned 2 will required twice the effort of a story assigned a 1.
 
+
+
 # Project part 4
 
+Each of the user stories below will need to be complete before project part 4 is due, and will be prioritized in descending order of Story Point value.
 
 ## Books:
-
-**Back-end / Front-end efforts:**
-
-**Test cases:**
-
-**Expected completion date:**
 
 ### US 01.01.01 / Story Point: 2
 **Story:**\
@@ -54,14 +51,7 @@ As an owner or borrower, I want to view any attached photograph for a book so I 
 As an owner, I want the book description by scanning it off the book (at least the ISBN) because it is quick, convenient, and more accurate.
 
 
-
 ## User Profile:
-
-**Back-end / Front-end efforts:**
-
-**Test cases:**
-
-**Expected completion date:**
 
 ### US 02.01.01 / Story Point: 2
 **Story:**\
@@ -88,14 +78,7 @@ As an owner, I want to view a list of all my books, filtered by status so I can 
 As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers to check who borrowed the book and when, if the book should be returned, and just to read the description of my books.
 
 
-
 ## Borrowing Books:
-
-**Back-end / Front-end efforts:**
-
-**Test cases:**
-
-**Expected completion date:**
 
 ### US 03.02.01 / Story Point: 4
 **Story:**\
@@ -106,16 +89,12 @@ As a borrower, I want search results to show each book not currently accepted or
 As a borrower, I want to view the geolocation of where to receive a book I will be borrowing so I know exactly where I need to pick up the book.
 
 
+
 # Project Part 5
 
+Each of the user stories below will need to be complete before project part 5 is due, and will be prioritized in descending order of Story Point value.
 
 ## Books:
-
-**Back-end / Front-end efforts:**
-
-**Test cases:**
-
-**Expected completion date:**
 
 ### US 06.01.01 / Story Point: 7
 **Story:**\
@@ -136,12 +115,6 @@ As a borrower, I want to receive an accepted book by scanning the book ISBN code
 
 ## User Profile:
 
-**Back-end / Front-end efforts:**
-
-**Test cases:**
-
-**Expected completion date:**
-
 ### US 05.01.01 / Story Point: 2
 **Story:**\
 As an owner, I want to accept a request on one of my books. (Any other requests are declined.) so that I am able to lend books intuitively.
@@ -149,7 +122,6 @@ As an owner, I want to accept a request on one of my books. (Any other requests 
 ### US 05.02.01 / Story Point: 1
 **Story:**\
 As an owner, I want to decline a request on one of my books, so I can to choose who to lend my books to or discard requests when there are more than one.
-
 
 ### US 04.03.01 / Story Point: 2
 **Story:**\
@@ -174,12 +146,6 @@ As a borrower, I want to view a list of books I am borrowing, each book with its
 
 ## Borrowing Books:
 
-**Back-end / Front-end efforts:**
-
-**Test cases:**
-
-**Expected completion date:**
-
 ### US 03.01.01 / Story Point: 6
 **Story:**\
 As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords because it gives me the option to search for books that are I am interested in.
@@ -194,12 +160,6 @@ As a borrower, I want to view the geolocation of where to receive a book I will 
 
 
 ## wow Factor:
-
-**Back-end / Front-end efforts:**
-
-**Test cases:**
-
-**Expected completion date:**
 
 ### wow Factor 1 / Story Point: 5
 **Story:**\
@@ -231,4 +191,8 @@ As a user I want to categorize books by genre so I can easily find books that I'
 
 
 
+# WOW Factor Use Cases
 
+
+
+...
