@@ -41,7 +41,7 @@ Stories are presented in the form:
 
 ### Send a Message:
 
-*      Use Case Mame: SendMessage
+*      Use Case Name: SendMessage
        Participating Actors: User (primary)
        Goal: Send a message to another user
        Trigger: User selects the option to send a message
