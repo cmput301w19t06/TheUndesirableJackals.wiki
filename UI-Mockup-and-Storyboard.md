@@ -16,6 +16,9 @@
 
 8. [Messaging and Managing Friends](#8-Messaging-and-Managing-Friends)
 
+## Full Storyboard
+![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-FullDiagram.png)
+
 ## 1. Login Activity
 
 [Back to top](#table-of-contents)
