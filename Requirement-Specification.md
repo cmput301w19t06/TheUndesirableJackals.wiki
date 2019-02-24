@@ -4,8 +4,62 @@ Stories are presented in the form:
 
        <ID number of story>
        As a <who/role>, I want <what/goal>. rationale: <why/benefit>
+# wow Factor:
 
-# **Must do:**
+## User Stories:
+
+1.     wow Factor 1
+       As an owner or borrower, I want to be able to send text messages to other users.
+       rationale: Option to communicate through the app for enquires regarding books.
+
+1.     wow Factor 2
+       As an owner or borrower, I want to be notified of new messages. Rationale:
+       Display new messages to users so they can respond as quickly as they can.
+
+1.     wow Factor 3
+       As an owner or borrower, I want to view a list of all my conversations sorted 
+       from most recent to oldest. Rationale: Able to see all message history and 
+       continue conversations.
+1.     wow Factor 4
+       As an owner or borrower, I want to be able to add other users to my friendlist.
+       Rationale: Have a list of people of interest.
+
+1.     wow Factor 5
+       As an owner or borrower, I want to accept friend requests. Rationale: Gives the
+       option to be selective with the people added to the friend list. 
+
+1.     wow Factor 6
+       As an owner or borrower, I want to decline friend requests. Rationale: Gives the
+       option to be selective with the people added to the friend list.
+
+1.     wow Factor 7
+       As an owner or borrower, I want to see friend recomendations on the basis of 
+       common books borrowed/owned, friends in common and search history. Rationale: 
+       Give the users the option to meet new people.
+
+## Use Cases:
+
+### Send a Message:
+
+*      Use Case Mame: SendMessage
+       Participating Actors: User (primary)
+       Goal: Send a message to another user
+       Trigger: User selects the option to send a message
+       Precondition: User knows the name of the user they want to message      
+       Postcondition: the message will be sent to the respective user
+
+*      Basic Flow:
+       1- User selects the option to send a message
+       2- System prompts the user to enter the receiver's name and message
+       3- User writes the receiver's name and message
+       4- System sends the message
+
+*      Exceptions:
+       2- User name does not exist
+       2.1- System displays an error and returns to step 2
+
+# Other Functionalities:
+## **Must do:**
 1.     US 02.01.01
        As an owner or borrower, I want a profile with a unique username and 
        contact information. Rationale: Unique accounts and basic contact info to display.
@@ -60,7 +114,7 @@ Stories are presented in the form:
        As an owner, I want to view a list of all my books, filtered by status. Rationale:
        Check current status of books.
 
-# **Should do:**
+## **Should do:**
 1.     US 02.03.01
        As an owner or borrower, I want to retrieve and show the profile of a presented 
        username. Rationale: Check contact info.
@@ -111,7 +165,7 @@ Stories are presented in the form:
        from most recent to oldest. Rationale: Able to see all message history and 
        continue conversations.
 
-# **Could do:**
+## **Could do:**
 1.     US 08.01.01
        As an owner, I want to optionally attach a photograph to a book of mine.
        Rationale: show the condition of a book.
