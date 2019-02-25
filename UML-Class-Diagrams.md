@@ -1,1 +1,1 @@
-## UML Class
+## UML Classes
