@@ -16,6 +16,8 @@
 
 8. [Messaging and Managing Friends](#8-Messaging-and-Managing-Friends)
 
+9. [Use Cases](#9-Use-Cases)
+
 ## Full Storyboard
 ![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-FullDiagram.png)
 
@@ -262,3 +264,7 @@
 * Display suggested Friend profile (Username, rating, contact info)
 * Ability to message suggested Friend
 * Ability to friend suggested Friend
+
+## 9. Use Cases
+[Back to top](#table-of-contents)
+![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/use%20case.png)
