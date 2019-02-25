@@ -7,4 +7,3 @@
 * [Requirement Specifications](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Requirement-Specification)
 * [UI Mockup & Storyboard](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/UI-Mockup-and-Storyboard)
 * [Glossary & Info. Sources](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Glossary-and-Information-Sources)
-* [UML Class Diagrams]
