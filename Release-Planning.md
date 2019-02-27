@@ -11,7 +11,7 @@ Each story has been assigned an estimated story point. A story point is a value 
 ### Devon - Database Management:
 
 *     static method
-      CreateAccountDB(String userName, String password, String email, String phoneNumber)
+      CreateAccountDB(String userName,String password,String email,String phoneNumber)
       Check the userName is unique
       Given the parameters create an object of User class 
       Write the new object
@@ -23,7 +23,8 @@ Each story has been assigned an estimated story point. A story point is a value 
 
 *     static method
       SearchForUserDB(String userName)
-      read and return the atribute contactInformation from object User containing userName
+      read and return the atribute contactInformation from object User containing 
+      userName
 
 *     static method
       AvailableBooks()
@@ -31,7 +32,8 @@ Each story has been assigned an estimated story point. A story point is a value 
       Returns list of books not currently accepted or borrowed
 
 *     set methods for User class
-      Implement code in User class that modify the atributes and write those changes on the database
+      Implement code in User class that modify the atributes and write those changes on 
+      the database
       
       setEmail(String newEmail)
       contactInformation.setEmail(String newEmail)
@@ -84,8 +86,8 @@ Each story has been assigned an estimated story point. A story point is a value 
       call the respective set methos from class Book to make the changes
 
 *     get methods of User class
-      Get the info from User object obtained in LogIn() (goes here since there is no need to do
-      more reads from the database)
+      Get the info from User object obtained in LogIn() (goes here since there is no 
+      need to do more reads from the database)
 
       getOwnedBooks()
       ownedBooks.getBooks()
@@ -107,7 +109,8 @@ Each story has been assigned an estimated story point. A story point is a value 
 *     static method
       BooksInformation()
       Calls getOwnedBooks()
-      Returns a list containing descriptions, statuses, and current borrowers of owned books
+      Returns a list containing descriptions, statuses, and current borrowers of owned 
+      books
       
       
       
