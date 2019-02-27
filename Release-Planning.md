@@ -6,10 +6,115 @@ Each story has been assigned an estimated story point. A story point is a value 
 
 # Project part 4
 
+## **Work Distribution:**
 
+### Devon - Database Management:
+
+*     static method
+      CreateAccountDB(String userName, String password, String email, String phoneNumber)
+      Check the userName is unique
+      Given the parameters create an object of User class 
+      Write the new object
+      return the new object
+
+*     static method
+      LogInDB(String userName)
+      read and return the object User containing userName
+
+*     static method
+      SearchForUserDB(String userName)
+      read and return the atribute contactInformation from object User containing userName
+
+*     static method
+      AvailableBooks()
+      Scans all the books on the database
+      Returns list of books not currently accepted or borrowed
+
+*     set methods for User class
+      Implement code in User class that modify the atributes and write those changes on the database
+      
+      setEmail(String newEmail)
+      contactInformation.setEmail(String newEmail)
+      and write the changes
+
+      setPhoneNumber(String newEmail)
+      contactInformation.setPhoneNumber(String newPhoneNumber)
+      and write the changes
+
+      addOwnedBook(Book newBook)
+      ownedBooks.addBook(Book newBook)
+      and write the changes
+
+      deleteOwnedBook(Book book)
+      ownedBooks.deleteBook(Book book)
+      and write the changes
+
+*     set methods for Book class
+      Just add code to write the changes on the database
+
+      setTitle(String newTitle)
+      setAuthor(String newAuthor) 
+      setISBN(String newISBN)
+      addImage(Image image)
+      deleteImage(Image image)
+      
+
+### Art and Felipe - Intermediate Functions and Testing
+
+*     static method
+      CreateAccount()
+      Retrieve userName, password, email and phoneNumber from user's input 
+      Calls CreateAccountDB() 
+
+*     static method
+      LogIn()
+      Retrieve user name and password from user's input
+      Calls LogInDB() to get the User object containing that user name 
+      Check the password is correct
+
+*     static method 
+      AddBook()
+      Retrieve title, author, isbn and owner from user's input 
+      Create an object Book with the information
+      Calls addOwnedBook()
+
+*     static method
+      SetBookDescription()
+      Retrieve changes to title, author, isbn, and/or image 
+      call the respective set methos from class Book to make the changes
+
+*     get methods of User class
+      Get the info from User object obtained in LogIn() (goes here since there is no need to do
+      more reads from the database)
+
+      getOwnedBooks()
+      ownedBooks.getBooks()
+
+*     get methods of Book class
+      
+      getImage()
+
+*     static method
+      BooksStatus()
+      Calls getOwnedBooks()
+      Returns a list filtered by status
+
+*     static method
+      Bookrequest(Book book)
+      Get atribute borrowRequests from user
+      Return a list of borrow requests that contain book
+
+*     static method
+      BooksInformation()
+      Calls getOwnedBooks()
+      Returns a list containing descriptions, statuses, and current borrowers of owned books
+      
+      
+      
+       
+     
 
 **Each of the user stories below will need to be complete before project part 4 is due, and will be prioritized in descending order of Story Point value.**
-
 
 
 ## Books:
