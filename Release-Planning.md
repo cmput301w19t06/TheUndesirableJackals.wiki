@@ -29,7 +29,7 @@ Each story has been assigned an estimated story point. A story point is a value 
 *     static method
       AvailableBooks()
       Scans all the books on the database
-      Returns list of books not currently accepted or borrowed
+      Return list of books not currently accepted or borrowed
 
 *     set methods for User class
       Implement code in User class that modify the atributes and write those changes on 
@@ -66,7 +66,7 @@ Each story has been assigned an estimated story point. A story point is a value 
 *     static method
       CreateAccount()
       Retrieve userName, password, email and phoneNumber from user's input 
-      Calls CreateAccountDB() 
+      Call CreateAccountDB() 
 
 *     static method
       LogIn()
@@ -78,19 +78,19 @@ Each story has been assigned an estimated story point. A story point is a value 
       AddBook()
       Retrieve title, author, isbn and owner from user's input 
       Create an object Book with the information
-      Calls addOwnedBook()
+      Call addOwnedBook()
 
 *     static method
       SetBookDescription()
       Retrieve changes to title, author, isbn, and/or image 
-      call the respective set methos from class Book to make the changes
+      call the respective set method(s) from class Book to make the changes
 
 *     get methods of User class
       Get the info from User object obtained in LogIn() (goes here since there is no 
       need to do more reads from the database)
 
       getOwnedBooks()
-      ownedBooks.getBooks()
+      Return ownedBooks.getBooks()
 
 *     get methods of Book class
       
@@ -98,8 +98,8 @@ Each story has been assigned an estimated story point. A story point is a value 
 
 *     static method
       BooksStatus()
-      Calls getOwnedBooks()
-      Returns a list filtered by status
+      Call getOwnedBooks()
+      Return a list filtered by status
 
 *     static method
       Bookrequest(Book book)
@@ -108,11 +108,11 @@ Each story has been assigned an estimated story point. A story point is a value 
 
 *     static method
       BooksInformation()
-      Calls getOwnedBooks()
-      Returns a list containing descriptions, statuses, and current borrowers of owned 
+      Call getOwnedBooks()
+      Return a list containing descriptions, statuses, and current borrowers of owned 
       books
       
-      
+*     Write test cases for all methods implemented in part 4
       
        
      
