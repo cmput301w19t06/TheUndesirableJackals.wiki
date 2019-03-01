@@ -1,40 +1,40 @@
 # Project Part  1 
 
-### Kaya Thiessen (kthiesse)
+**Kaya Thiessen** _(kthiesse)_
 * Contribution 1
 * Contribution 2
 
-### Mohamed Ahmed (maahmed1)
+**Mohamed Ahmed** _(maahmed1)_
 * Contribution 1
 * Contribution 2
 
-### Devon Deweert (deweert)
+**Devon Deweert** _(deweert)_
 * Contribution 1
 * Contribution 2
 
-### Felipe Rodriguez Atuesta (sfrodrig)
+**Felipe Rodriguez Atuesta** _(sfrodrig)_
 * Contribution 1
 * Contribution 2
 
-### Art Renzo Limbaga (limbaga)
+**Art Renzo Limbaga** _(limbaga)_
 * Initial Glossary
 * Contributed to MockUp and Storyboard
 
 # Project Part  2
 
-### Kaya Thiessen (kthiesse)
+**Kaya Thiessen** _(kthiesse)_
 * Contribution 1
 * Contribution 2
 
-### Mohamed Ahmed (maahmed1)
+**Mohamed Ahmed** _(maahmed1)_
 * Contribution 1
 * Contribution 2
 
-### Devon Deweert (deweert)
+**Devon Deweert** _(deweert)_
 * Contribution 1
 * Contribution 2
 
-### Felipe Rodriguez Atuesta (sfrodrig)
+**Felipe Rodriguez Atuesta** _(sfrodrig)_
 * Contribution 1
 * Contribution 2
 
