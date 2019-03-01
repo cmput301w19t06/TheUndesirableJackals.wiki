@@ -13,8 +13,9 @@
 * Contribution 2
 
 **Felipe Rodriguez Atuesta** _(sfrodrig)_
-* Contribution 1
-* Contribution 2
+* Wrote wow Factor user stories and use case
+* Wrote back-end work distribution and release planning
+* Added story point and priorities for user stories
 
 **Art Renzo Limbaga** _(limbaga)_
 * Initial Glossary
@@ -35,8 +36,9 @@
 * Contribution 2
 
 **Felipe Rodriguez Atuesta** _(sfrodrig)_
-* Contribution 1
-* Contribution 2
+* Helped design UML diagrams
+* Helped write java classes from diagrams
+* Helped fix minor errors on unit tests
 
 ### Art Renzo Limbaga (limbaga)
 * Contributed to UML Diagram
