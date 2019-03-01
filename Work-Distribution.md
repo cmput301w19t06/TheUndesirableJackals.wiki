@@ -17,8 +17,8 @@
 * Contribution 2
 
 ### Art Renzo Limbaga (limbaga)
-* Contribution 1
-* Contribution 2
+* Initial Glossary
+* Contributed to MockUp and Storyboard
 
 # Project Part  2
 
@@ -39,5 +39,6 @@
 * Contribution 2
 
 ### Art Renzo Limbaga (limbaga)
-* Contribution 1
-* Contribution 2
+* Contributed to UML Diagram
+* Initial code for JAVA clasess
+* JUnit Testing
