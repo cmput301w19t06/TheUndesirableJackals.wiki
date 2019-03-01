@@ -1,4 +1,4 @@
-# Project Part  1 
+# Project Part  2
 
 **Kaya Thiessen** _(kthiesse)_
 * Contribution 1
@@ -20,7 +20,7 @@
 * Initial Glossary
 * Contributed to MockUp and Storyboard
 
-# Project Part  2
+# Project Part  3
 
 **Kaya Thiessen** _(kthiesse)_
 * Contribution 1
