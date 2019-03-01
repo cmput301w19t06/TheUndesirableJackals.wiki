@@ -23,7 +23,7 @@ To create something that we can be proud of (Oh and also to pass CMPUT 301 👍)
 * [UI Mockup & Storyboard](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/UI-Mockup-and-Storyboard)
 * [Glossary & Information Sources](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Glossary-and-Information-Sources)
 * [UML Class Diagrams](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/UML-Class-Diagrams)
-* [Workload Distribution](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Work-Distribution)
+* [Workload Distribution](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Workload-Distribution)
 
 **Other Information**
 * [Coding Convention](https://github.com/ribot/android-guidelines/blob/master/project_and_code_guidelines.md)
