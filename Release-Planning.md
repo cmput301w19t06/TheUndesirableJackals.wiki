@@ -8,7 +8,7 @@ Each story has been assigned an estimated story point. A story point is a value 
 
 ## **Work Distribution:**
 
-### Devon - Database Management:
+### Devon - Database Management
 
 *     static method
       CreateAccountDB(String userName,String password,String email,String phoneNumber)
@@ -114,8 +114,13 @@ Each story has been assigned an estimated story point. A story point is a value 
       
 *     Write test cases for all methods implemented in part 4
       
-       
-     
+### Kaya and Mohamed - UI
+
+*     Activities and xml files:
+      LogIn
+      MainHomeView
+      AditionalMenu
+      Adding and Deleting Books
 
 **Each of the user stories below will need to be complete before project part 4 is due, and will be prioritized in descending order of Story Point value.**
 
