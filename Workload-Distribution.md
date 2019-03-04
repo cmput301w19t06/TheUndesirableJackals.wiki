@@ -28,8 +28,9 @@
 * Contribution 2
 
 **Mohamed Ahmed** _(maahmed1)_
-* Contribution 1
-* Contribution 2
+* Contributed to use cases
+* Checked errors for the UML Diagrams
+* Started working on layouts for the app
 
 **Devon Deweert** _(deweert)_
 * Contribution 1
