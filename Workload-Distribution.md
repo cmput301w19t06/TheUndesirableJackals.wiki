@@ -1,8 +1,8 @@
 # Project Part  2
 
 **Kaya Thiessen** _(kthiesse)_
-* Contribution 1
-* Contribution 2
+* Contributed to User Interfaces
+* Contributed to Story Boards
 
 **Mohamed Ahmed** _(maahmed1)_
 * Contribution 1
@@ -24,8 +24,8 @@
 # Project Part  3
 
 **Kaya Thiessen** _(kthiesse)_
-* Contribution 1
-* Contribution 2
+* Use cases for User Interface
+* Updated Story Boards to fit feedback
 
 **Mohamed Ahmed** _(maahmed1)_
 * Contributed to use cases
