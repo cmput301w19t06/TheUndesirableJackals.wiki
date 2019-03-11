@@ -45,3 +45,29 @@
 * Contributed to UML Diagram
 * Initial code for JAVA clasess
 * JUnit Testing
+
+# Project Part  4
+
+**Kaya Thiessen** _(kthiesse)_
+* LOREM IPSUM
+* LOREM IPSUM
+
+**Mohamed Ahmed** _(maahmed1)_
+* LOREM IPSUM
+* LOREM IPSUM
+* LOREM IPSUM
+
+**Devon Deweert** _(deweert)_
+* Contribution 1
+* Contribution 2
+
+**Felipe Rodriguez Atuesta** _(sfrodrig)_
+* LOREM IPSUM
+* LOREM IPSUM
+* LOREM IPSUM
+
+### Art Renzo Limbaga (limbaga)
+* LOREM IPSUM
+* LOREM IPSUM
+* LOREM IPSUM
+
