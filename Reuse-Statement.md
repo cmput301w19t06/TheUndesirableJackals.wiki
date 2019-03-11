@@ -1,6 +1,6 @@
 # March 10, 2019:
 
-### Code from activity "Book Search" was copied from [this source](https://github.com/google-developer-training/android-fundamentals/blob/master/WhoWroteIt/app/src/main/java/com/example/android/whowroteit/MainActivity.java) by Felipe.
+### Code from activity "BookSearch" was copied from [this source](https://github.com/google-developer-training/android-fundamentals/blob/master/WhoWroteIt/app/src/main/java/com/example/android/whowroteit/MainActivity.java) by Felipe.
 
 **The following modifications were made:**<br/>
     Class name (line 46)<br/>
