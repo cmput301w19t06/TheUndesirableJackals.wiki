@@ -9,8 +9,8 @@
 * Contribution 2
 
 **Devon Deweert** _(deweert)_
-* Contribution 1
-* Contribution 2
+* Contributed to Release planning
+* Contributed to Requirements and Specifications
 
 **Felipe Rodriguez Atuesta** _(sfrodrig)_
 * Wrote wow Factor user stories and use case
@@ -33,8 +33,8 @@
 * Started working on layouts for the app
 
 **Devon Deweert** _(deweert)_
-* Contribution 1
-* Contribution 2
+* Contributed to Addressing Project part 2 feedback
+* Contributed to Object-Oriented Analysis and Design
 
 **Felipe Rodriguez Atuesta** _(sfrodrig)_
 * Helped design UML diagrams
@@ -58,8 +58,8 @@
 * LOREM IPSUM
 
 **Devon Deweert** _(deweert)_
-* Contribution 1
-* Contribution 2
+* Contributed to Database access and backend
+* Contributed to Login, book scanning, image storage, and authentication
 
 **Felipe Rodriguez Atuesta** _(sfrodrig)_
 * LOREM IPSUM
