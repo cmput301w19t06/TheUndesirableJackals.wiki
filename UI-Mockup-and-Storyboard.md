@@ -19,13 +19,13 @@
 9. [Use Cases](#9-Use-Cases)
 
 ## Full Storyboard
-![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-FullDiagram.png)
+![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/docs/MockupsAndStoryBoards/MockupAndStoryBoard-FullDiagram.png)
 
 ## 1. Login Activity
 
 [Back to top](#table-of-contents)
 
-![Login Activity Image](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-LoginActivity.jpg)
+![Login Activity Image](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/docs/MockupsAndStoryBoards/MockupAndStoryBoard-LoginActivity.jpg)
 
 **1.1 Initial startup/login**
 
@@ -40,7 +40,7 @@
 ## 2. Main Home View
 [Back to top](#table-of-contents)
 
-![Main Home View  Image](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-MainHomeView.jpg)
+![Main Home View  Image](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/docs/MockupsAndStoryBoards/MockupAndStoryBoard-MainHomeView.jpg)
 
 **2.1 My Books tab**
 
@@ -65,7 +65,7 @@
 ## 3. Additional Menu
 [Back to top](#table-of-contents)
 
-![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Additional%20MenuVIew.png)
+![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/docs/MockupsAndStoryBoards/MockupAndStoryBoard-Additional%20MenuVIew.png)
 
 **3.1 Profile**
 * Stores user contact information
@@ -90,7 +90,7 @@
 ## 4. Adding and Deleting books in My Books
 [Back to top](#table-of-contents)
 
-![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Adding%26DeletingBooks.png)
+![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/docs/MockupsAndStoryBoards/MockupAndStoryBoard-Adding%26DeletingBooks.png)
 
 **4.1 My Books Tab**
 * Shows A list of books a user owns
@@ -129,7 +129,7 @@
 ## 5. Searching
 [Back to top](#table-of-contents)
 
-![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Searchviews)
+![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/docs/MockupsAndStoryBoards/MockupAndStoryBoard-Searchviews)
 
 **5.1.1 My Books Keyboard**
 
@@ -174,7 +174,7 @@
 ## 6. Requesting Books
 [Back to top](#table-of-contents)
 
-![Requesting](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Requesting.jpg)
+![Requesting](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/docs/MockupsAndStoryBoards/MockupAndStoryBoard-Requesting.jpg)
 
 **6.1 (Borrower's Point of view)**
 * 6.1.1 shows an available book in the library
@@ -189,7 +189,7 @@
 * 6.2.5 once the a book request has been accepted the owner is then prompted to set a meet location for book hand off
 * 6.2.6 shows a quick message to let the borrower know that the request has been accepted and the borrower has been notified
 
-![Requesting2](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-Requesting2.jpg)
+![Requesting2](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/docs/MockupsAndStoryBoards/MockupAndStoryBoard-Requesting2.jpg)
 
 **6.3 (Book hand off owner's perspective)**
 * 6.3.1 From the "My Books" list, the owner will select a book that has been accepted for borrowing.
@@ -246,7 +246,7 @@
 ## 8. Messaging and Managing Friends
 [Back to top](#table-of-contents)
 
-![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/MockupAndStoryBoard-MessagingFriends.png)
+![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/docs/MockupsAndStoryBoards/MockupAndStoryBoard-MessagingFriends.png)
 
 **8.1 Friend Profile**
 
@@ -267,4 +267,4 @@
 
 ## 9. Use Cases
 [Back to top](#table-of-contents)
-![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/doc/MockupsAndStoryBoards/use%20case.png)
+![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/docs/MockupsAndStoryBoards/use%20case.png)
