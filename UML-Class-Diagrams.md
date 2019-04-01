@@ -1,6 +1,6 @@
 ## UML Classes
 
-### Base Classes DIagrams (Updated 03-31-2019):
+### Base Classes Diagrams (Updated 03-31-2019):
 ![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/docs/UMLDiagrams/UML-0.0.4.png)
 
 ### UI Diagrams:
