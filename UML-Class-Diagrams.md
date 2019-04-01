@@ -6,7 +6,7 @@
 ### UI Diagrams:
 ![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/docs/UMLDiagrams/UML-Front_End.jpg)
 
-### Firebase Layout (Updated 03-31-2019):
+### Firebase Layout (Updated 01-04-2019):
 ```
 {
 	"books" : {
@@ -30,6 +30,28 @@
 	}
 	"deviceToken" : {
 		userName : String
+	}
+	"friends" : {
+		userName : {
+			"userList" : {
+				"email" : String,
+				"phoneNumber" : String, 
+				"userName" : String,
+				"userPhoto" : String
+			}
+		}
+	}
+	"messages" : {
+		userName : {
+			senderKey : {
+				"from" : String,
+				"message" : String,
+				"receiverKey" : String,
+				"seen" : Boolean,
+				"senderKey" : String 
+				"to" : String
+			}
+		}
 	}
 	"registered" : {
 		"uid" : {
