@@ -257,6 +257,11 @@ As a borrower, I want to view the geolocation of where to receive a book I will 
 
 **Each of the user stories below will need to be complete before project part 5 is due, and will be prioritized in descending order of Story Point value.**
 
+### WOW factor not implemented
+```
+        Suggested friends based on book interest
+        Categorizing books based on genre
+```
 
 
 ## Books:
