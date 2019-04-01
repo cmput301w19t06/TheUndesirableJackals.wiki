@@ -209,6 +209,50 @@ As a borrower, I want to view the geolocation of where to receive a book I will 
 
 # Project Part 5
 
+## Tentative Workload Distribution:
+
+### Devon - Database Management
+```
+	Implement ISBN scan in create a book acivity
+	Implement ISBN scan for handing off and returning a book
+	Save and retrieve photos
+	Save and retrieve requests
+	Request notifications
+	Save and retrieve messages
+	Message notification
+	Save and retrieve a friend list
+	Save and retrieve favorite books
+```
+
+### Art & Felipe - Intermediate Functions and Testing
+```
+	Implement Google Books API to retrieve book descriptions
+	Set and edit photos
+	Set a pick up location when accepting a request
+	Display requests and their status 
+	Display accepted and borrowed books
+	Result filtering by key word, author etc.
+	Display messages 
+	Send friend requests
+	Accept friend requests
+	Display users with common interests as suggested friends
+	Display favorite books
+	Add UI tests
+	Update unit tests
+```
+
+### Kaya & Mohammed - UI
+```
+        Implement the following activities:
+	Create a book (with ISBN scan support)
+	Display book info (with photo display support)
+	Accept and decline requests
+	Implement borrowed books fragment 
+	Display geolocation of an accepted pick up request
+	Messages
+	Friend list and friend requests 
+	Favorite books
+```
 
 
 **Each of the user stories below will need to be complete before project part 5 is due, and will be prioritized in descending order of Story Point value.**
