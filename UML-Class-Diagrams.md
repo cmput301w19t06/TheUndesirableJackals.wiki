@@ -6,7 +6,7 @@
 ### UI Diagrams:
 ![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/docs/UMLDiagrams/UML-Front_End.jpg)
 
-### Firebase Layout (Updated March 03-31-2019):
+### Firebase Layout (Updated 03-31-2019):
 ```
 {
 	"books" : {
