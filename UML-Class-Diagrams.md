@@ -4,7 +4,7 @@
 ![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/docs/UMLDiagrams/UML-0.0.4.png)
 
 ### UI Diagrams:
-![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/docs/UMLDiagrams/UML-Front_End.jpg)
+![](https://github.com/cmput301w19t06/TheUndesirableJackals/blob/master/docs/UMLDiagrams/UI%20UML%202.0.jpg)
 
 ### Firebase Layout (Updated 01-04-2019):
 ```
