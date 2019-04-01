@@ -10,3 +10,4 @@
 * [UML Class Diagrams](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/UML-Class-Diagrams)
 * [Workload Distribution](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Workload-Distribution)
 * [Reuse Statement](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Reuse-Statement)
+* [Presentation](https://github.com/cmput301w19t06/TheUndesirableJackals/wiki/Presentation)
