@@ -12,7 +12,7 @@
 * Contributed to Release planning
 * Contributed to Requirements and Specifications
 
-**Felipe Rodriguez Atuesta** _(sfrodrig)_
+**
 * Wrote wow Factor user stories and use case
 * Wrote back-end work distribution and release planning
 * Added story point and priorities for user stories
@@ -36,7 +36,7 @@
 * Contributed to Addressing Project part 2 feedback
 * Contributed to Object-Oriented Analysis and Design
 
-**Felipe Rodriguez Atuesta** _(sfrodrig)_
+**
 * Helped design UML diagrams
 * Helped write java classes from diagrams
 * Helped fix minor errors on unit tests
@@ -61,7 +61,7 @@
 * Contributed to Database access and backend
 * Contributed to Login, book scanning, image storage, and authentication
 
-**Felipe Rodriguez Atuesta** _(sfrodrig)_
+**
 * LOREM IPSUM
 * LOREM IPSUM
 * LOREM IPSUM
